@@ -1,0 +1,12 @@
+## trail-patch.png
+
+Outil intégré image_gen, nouvelle génération sur fond transparent. PNG original conservé ; découpage natif en sprites Unity.
+
+Create a production terrain texture for a native Unity 2D pixel art RPG, straight overhead ground, no perspective. TRANSPARENT background. A single large rounded square patch of compact dusty copper-peach sand fills 96 percent of the square canvas, with an irregular organically chipped pixel edge and scattered fine grains at its perimeter. The CENTRAL TWO THIRDS MUST BE COMPLETELY OPAQUE AND UNIFORM. All four edges of the rounded square must run almost straight, within outermost 8 percent of image. This will be sliced into a 3 by 3 nine-slice terrain atlas: center is seamless plain sand, edge cells become continuous trail borders, four corner cells are outward rounded corners. Avoid isolated clumps or oval outline: broad rectangular patch with short softly rounded corners, no border frame. Palette dusty reddish peach (#c57e59), subtle terracotta grains, limited palette, tiny crisp pixel clusters, very sparse texture and no broad lighting gradients. Warm reddish alien desert, rich 16-bit JRPG style. No rocks, plants, shadows, lettering, grid lines, water, horizon, scenery, panel divisions, bevel or protruding ledge. Flat dirt surface at ground level, crisp pixels, genuinely transparent outside the sand patch.
+
+## beacon.png
+
+Outil intégré image_gen, nouvelle génération sur fond transparent. PNG original conservé ; découpage natif en sprites Unity.
+
+Create one isolated reusable pixel art sprite for a high-quality 16-bit science-fiction JRPG, transparent background. A small weathered ivory navigation beacon kiosk, viewed from elevated three-quarter top-down RPG angle, front facing down. Waist high relative to a human, compact thick rectangular body, dark navy screen with a simple bright cyan upward-right ARROW symbol indicating a cave to northeast (no text), copper hinges and scuffed ivory housing, stable squat two-foot base. Warm upper-left light and plum shadows, limited detailed pixel palette matching a dusty red sandstone desert with blue-green alien trees and an ivory shuttle. Strong readable silhouette, crisp pixel clusters, no blur, no painted ground under it, no cast shadow, no decorative frame, no humans or extra objects. Center full object with 10 percent transparent margin. This is a game asset not a screenshot.
+

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a099634d530fa124cac0cde412e52106, type: 3}
+  m_Name: Chemin
+  m_EditorClassIdentifier: Assembly-CSharp::DesertTrailTile
+  patches:
+  - {fileID: -8929807403298434018, guid: b83c5fc3df79b93429d3a6a01cd5f6f3, type: 2}
+  - {fileID: -1611272395039322562, guid: b83c5fc3df79b93429d3a6a01cd5f6f3, type: 2}
+  - {fileID: 462122740424664302, guid: b83c5fc3df79b93429d3a6a01cd5f6f3, type: 2}
+  - {fileID: 5018026650028091234, guid: b83c5fc3df79b93429d3a6a01cd5f6f3, type: 2}
+  - {fileID: -7393784951139742995, guid: b83c5fc3df79b93429d3a6a01cd5f6f3, type: 2}
+  - {fileID: -4112631087007164450, guid: b83c5fc3df79b93429d3a6a01cd5f6f3, type: 2}
+  - {fileID: -3575433759066713288, guid: b83c5fc3df79b93429d3a6a01cd5f6f3, type: 2}
+  - {fileID: 662084643575235401, guid: b83c5fc3df79b93429d3a6a01cd5f6f3, type: 2}
+  - {fileID: 383946106741706114, guid: b83c5fc3df79b93429d3a6a01cd5f6f3, type: 2}

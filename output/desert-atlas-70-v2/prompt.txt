@@ -1,0 +1,80 @@
+Use case: stylized-concept. Asset: one production JRPG red-desert tile atlas.
+Edit the supplied COLOR LAYOUT into finished pixel art. It is a strict spatial template, not the final art. Preserve all region positions, proportions, empty areas, and the 16 columns by 9 rows structure. Keep the entire 16:9 canvas, with no margins. Do not add a grid.
+
+Cohesive 16-bit JRPG pixel-art environment atlas for a Unity tilemap.
+Every asset uses the SAME pixel density, material scale and lighting.
+
+One final cell is exactly 70x70 actual pixels.
+Ground is seen from above. Elevation is represented only by
+south-facing vertical cliff fronts, without east/west cliff side planes.
+Props use the same classic JRPG map projection.
+
+Use deliberate pixel clusters, with a common two-pixel drawing unit
+in the final atlas. Do not give props finer detail than terrain.
+Large objects occupy more cells without changing zoom.
+
+Light comes from the top-left. Limited shared palette: #261F2D #493441 #714743 #994F42 #BD6B49 #D58E5B #B28262 #D3AB7B #E8C99B #F0DFC0 #354E59 #456D75 #648D8B #91B0A3 #555660 #8B8990.
+No text, labels, visible grid lines, borders, gutters, or outer margin.
+No anti-aliasing, smooth gradients, painted checkerboard or framing.
+
+Ground, path and water cells are fully opaque.
+Use real transparency around props, outside plateau outlines,
+and in unused cells. No translucent veil over drawn surfaces.
+
+Create ONE coherent red-desert game atlas using the supplied layout.
+The whole canvas is 16 equal columns by 9 equal rows.
+Final export: 1120x630 pixels, with 70x70 cells throughout.
+All modules share one pixel scale and one camera orientation.
+
+Keep every reserved region in exactly its assigned position and size.
+The four top blocks are 4x4 transition kits, each with 13 occupied cells:
+path on sand; horizontal plateau top; shallow water on sand;
+deep water on shallow water. Preserve their three empty cells each.
+
+At row 4, columns 0-3 contain four calm sand variants.
+Columns 4-8 contain five south-facing 1x2 cliff modules, joining into
+one straight wall: left end, middle A, middle B, middle C, right end.
+Columns 9-10 contain a 2x2 ramp; column 11 a 1x2 staircase;
+columns 12-13 a 2x2 cave entrance; columns 14-15 a 2x2 industrial tank.
+
+The lower area contains the natural and technological objects at the
+positions given in the inventory. Trees have pale twisted trunks and
+compact muted blue-green leaf masses. Rocks share the cliff sandstone.
+Technology uses gray-violet metal, faded chalk paint, copper fittings,
+and restrained rust-orange dust. Keep silhouettes readable and quiet.
+
+Draw height using south-facing cliff fronts only. Cliff fronts and
+access pieces span two cells vertically, with matching levels.
+The plateau-top block contains no vertical wall faces.
+The cave is a dark opening at ground level.
+
+Keep path and terrain transitions flat. Shallow water reveals sand;
+deep water is opaque and never directly borders land.
+No large waves, lattice-like caustics, neon glow or foam ribbons.
+
+Use the same limited palette, top-left light, pixel clusters and
+texture density everywhere. Do not zoom each object independently:
+its assigned number of cells determines its physical size.
+No labels, borders, grid lines, padding, or illustrative scene.
+
+EXACT CONTENT OF THE LOWER THREE ROWS, zero-based coordinates, all bottom edges aligned at row 9:
+- parasol xeno tree at column 0, row 6, width 3 cells and height 3 cells;
+- forked xeno tree at column 3, row 6, width 2 cells and height 3;
+- large sandstone rock at column 5, row 7, size 2x2;
+- small sandstone stone at column 7, row 8, size 1x1;
+- dry twig shrub at column 8, row 8, size 1x1;
+- fleshy blue-green leaf rosette at column 9, row 8, size 1x1;
+- metal crate at column 10, row 8, size 1x1;
+- slim beacon at column 11, row 7, size 1x2;
+- detached horizontal pipe at column 12, row 8, size 2x1;
+- bent detached metal panel at column 14, row 8, size 2x1.
+
+The two trees need natural twisted branching trunks and fleshy leaf masses, not geometric lollipops. The guide only reserves their physical sizes. The metal tank is the upper right prop at column 14 row 4, size 2x2, with a valve and feet.
+The large rust-colored rectangle in the middle is the continuous vertical cliff front, NOT horizontal ground. Give it horizontal sandstone strata. Its height exactly matches the ramp, staircase and cave beside it, spanning rows 4-5.
+Only the cliff-front modules contain vertical rock faces; the plateau block above them is FLAT horizontal ground with a thin eroded rim.
+Quiet material textures, coarse deliberate SNES pixels, consistent detail scale, no extra decorative objects.
+Avoid: different pixel scales between assets, independently zoomed objects,
+isometric cliffs, vanishing points, visible cliff side faces,
+photorealism, 3D render, blur, smooth gradients, anti-aliasing,
+text, labels, visible grid lines, gutters, padding, decorative frames,
+long cast shadows, terrain pedestals under props, baked particles

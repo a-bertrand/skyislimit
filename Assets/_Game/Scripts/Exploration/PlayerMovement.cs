@@ -39,16 +39,6 @@ public class PlayerMovement : MonoBehaviour
         moveAction.AddBinding("<Gamepad>/leftStick");
     }
 
-    private void Start()
-    {
-        // Retour de combat : on replace le joueur là où il était
-        if (GameSession.TryConsumePlayerReturnPosition(out var position))
-        {
-            transform.position = position;
-            rb.position = position;
-        }
-    }
-
     private void OnEnable() => moveAction.Enable();
     private void OnDisable() => moveAction.Disable();
     private void OnDestroy() => moveAction?.Dispose();
@@ -56,7 +46,7 @@ public class PlayerMovement : MonoBehaviour
     private void Update()
     {
         // Lecture des entrées à chaque frame
-        moveInput = GameMenu.IsOpen || SceneTransition.IsBusy || GameSession.HasPendingEncounter
+        moveInput = Time.timeScale <= 0
             ? Vector2.zero : Vector2.ClampMagnitude(moveAction.ReadValue<Vector2>(), 1f);
     }
 

@@ -1,0 +1,139 @@
+PLANCHE DÉSERT COMPLET — 70 × 70
+
+Le PNG à utiliser est desert-complet-70.png.
+Il mesure 2240 × 1960 pixels, soit 32 colonnes et 28 lignes de 70 pixels.
+Les sources de génération et l'assemblage de contrôle sont rangés dans _work.
+
+Les couleurs suivent les prefabs Falaise-Angle et Arbre-Xeno du projet.
+Les sommets sont pêche clair, les creux rocheux brun-violet, les troncs
+gris-beige et les feuillages bleu-vert avec des ombres plus marquées.
+La matière des sommets est commune aux plateformes, montagnes et paliers.
+
+IMPORT UNITY
+
+Sprite (2D and UI), Multiple, Pixels Per Unit 70.
+Max Size 4096, Point, Compression None, Mip Maps désactivé.
+Sprite Editor > Slice > Grid By Cell Size > 70 × 70.
+Offset 0, Padding 0. Grid Cell Size 1 × 1. Scale 1.
+La copie située dans Assets/_Game/Art/DesertModular/Complet70 est prise en charge
+par l'importeur du projet avec ces réglages et 896 rectangles de découpage.
+
+Les chemins ont un fond transparent. Les peindre sur une Tilemap au-dessus
+du sol. Exemple de tri avec la couche Default, sol à -20, chemins à -10,
+personnage et décors à 0.
+
+REPÉRAGE
+
+Compter colonnes et lignes à partir de 1, depuis le coin supérieur gauche.
+
+Ligne 1
+  Colonnes 1–8      huit sols sable orange.
+  Colonnes 9–16     huit intérieurs de chemin clair.
+  Colonnes 17–24    huit sols communs aux plateformes et montagnes.
+  Colonnes 25–28    quatre eaux peu profondes.
+  Colonnes 29–32    quatre eaux profondes.
+
+Lignes 2–7
+  Colonnes 1–8      47 contours de chemin.
+  Colonnes 9–16     47 contours de plateforme.
+  Colonnes 17–24    47 contours de montagne.
+  Colonnes 25–32    47 contours d'eau peu profonde.
+
+Lignes 8–13, colonnes 1–8
+  47 contours d'eau profonde sur eau peu profonde.
+
+ORDRE COMMUN AUX CINQ BLOCS DE CONTOURS
+
+Première ligne du bloc, de gauche à droite
+  Centre, bord N, bord E, bord S, bord O, coin extérieur NO, NE, SE.
+Deuxième ligne du bloc
+  Coin extérieur SO, coin intérieur NO, NE, SE, SO, passage vertical,
+  passage horizontal, îlot isolé.
+Les lignes suivantes contiennent les terminaisons, les T, le croisement
+et les combinaisons de coins. La dernière case est vide.
+Le détail de chaque masque est consigné dans _work/inventaire.csv.
+
+GRANDES FALAISES
+
+Lignes 8–11, colonnes 9–32
+  Six modules hauts de 4 × 4 cases, sommet inclus.
+  Sélectionner les quatre colonnes et les quatre lignes ensemble.
+  Premier module à gauche, quatre milieux répétables, dernier module à droite.
+
+Lignes 12–14, colonnes 9–32
+  Les six parois seules, chacune de 4 × 3 cases.
+  Elles se raccordent horizontalement. Utiliser un module complet pour
+  obtenir directement la liaison entre sommet et paroi.
+
+Lignes 21–23, colonnes 1–24
+  Six falaises basses de 4 × 3 cases, sommet inclus.
+  Même ordre, extrémité gauche, quatre milieux, extrémité droite.
+  Chaque strate principale occupe une ligne entière de 70 pixels.
+
+ARBRES, ROCHERS ET PLANTES
+
+Les 17 prefabs sont prêts à glisser dans la scène depuis
+Assets/_Game/Prefabs/DesertModular/Complet70.
+Chaque prefab utilise un sprite entier avec un pivot au pied et 70 PPU.
+Les cinq arbres et huit rochers ont une collision basse. Les quatre plantes
+sont traversables. Tous utilisent Default, Order in Layer 0 et un tri par pivot.
+Les sprites entiers partagent le PNG via Complet70/Decors.asset.
+
+Le menu Tools > RPG > Palette desert 70 > Creer les prefabs du desert complet
+permet de préparer les assets. Il conserve les prefabs existants et leurs réglages.
+
+Les emplacements graphiques dans l'image sont les suivants.
+
+Lignes 15–19, colonnes 1–20
+  Cinq arbres. Sélectionner des rectangles de 4 × 5 cases.
+  Le jeune arbre est volontairement plus petit, à densité de détail comparable.
+
+Lignes 15–17, colonnes 21–32
+  Quatre grands rochers, chacun de 3 × 3 cases.
+
+Lignes 18–19
+  Quatre petits rochers de 2 × 2 cases débutant aux colonnes 21, 24, 27 et 30.
+
+Lignes 21–22, colonnes 25–32
+  Quatre plantes de 2 × 2 cases.
+
+ARRONDIS ET ESCALIERS
+
+Lignes 25–28
+  Colonnes 1–2      arrondi gauche de falaise haute.
+  Colonnes 3–4      arrondi droit de falaise haute.
+  Colonnes 9–10     escalier haut étroit de 2 × 4 cases.
+  Colonnes 11–13    escalier haut large de 3 × 4 cases.
+
+Lignes 25–27
+  Colonnes 5–6      arrondi gauche de falaise basse.
+  Colonnes 7–8      arrondi droit de falaise basse.
+  Colonnes 14–15    escalier bas étroit de 2 × 3 cases.
+  Colonnes 16–18    escalier bas large de 3 × 3 cases.
+
+Les arrondis encadrent les milieux de façade. Les escaliers remplacent une
+portion de façade et montent vers le nord. Sélectionner le rectangle complet
+de chaque module dans la palette. Prévoir une ouverture correspondante dans
+les collisions de la montagne pour laisser passer le personnage.
+
+ASSEMBLAGE
+
+Choisir les bords selon la direction du vide autour de la surface.
+Les contours N/E/S/O gardent une caméra et un éclairage fixes.
+Les parois visibles sont orientées sud.
+Entourer la zone d'eau profonde d'au moins une case d'eau peu profonde.
+Remplacer les centres par les variantes de matière de la première ligne
+pour varier le sol sans déplacer ses raccords.
+
+L'image _work/assemblage.png utilise les cases du PNG final.
+Le rapport _work/validation.txt contrôle les raccords compatibles.
+Les motifs des petites cases restent perceptibles sur de grandes surfaces.
+
+Les illustrations ont été créées avec l'outil ImageGen intégré, puis préparées
+sur la grille par Tools/BuildDesertBiome.ps1. Les prompts sont conservés
+dans _work/prompts.txt, avec la dernière correction des falaises dans
+_work/cliff-revision-prompt.txt.
+Les corrections de transparence, arrondis et escaliers sont décrites dans
+_work/prompts-corrections.txt. Les rapports Unity et prefabs sont dans _work.
+La révision des couleurs réalisée avec ImageGen intégré est documentée dans
+_work/contrast/prompts.txt, avec les deux images de référence dans ce dossier.

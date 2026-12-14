@@ -1,0 +1,8 @@
+PASS Prefabs=81 ShadowShapes=66
+PASS Falaise-Large shadow pixels outside sprite: left=104009 right=98176
+PASS Falaise-01-Front-A shadow pixels outside sprite: left=88682 right=88470
+PASS Arbre-Xeno shadow pixels outside sprite: left=24177 right=26064
+PASS Tree wind visible: 3820 pixels
+PASS Caisse shadow pixels outside sprite: left=26269 right=27554
+PASS Arche-Rocheuse shadow pixels outside sprite: left=46086 right=46202
+PASS Scene state preserved: Desert dirty=True

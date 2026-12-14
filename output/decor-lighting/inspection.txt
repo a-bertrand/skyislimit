@@ -1,0 +1,324 @@
+Assets/_Game/Prefabs/DesertModular/Complet70/Arbre-Ancien.prefab | Regular
+  Arbre-Ancien | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-Ancien/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Arbre-Fourchu.prefab | Regular
+  Arbre-Fourchu | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-Fourchu/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Arbre-Incline.prefab | Regular
+  Arbre-Incline | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-Incline/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Arbre-Jeune.prefab | Regular
+  Arbre-Jeune | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-Jeune/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Arbre-Parasol.prefab | Regular
+  Arbre-Parasol | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-Parasol/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Buisson-Sec.prefab | Regular
+  Buisson-Sec | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Complet70/Eau-Animee.prefab | Regular
+  Eau | TilemapRenderer | SkyIsLimit/2D/Water Wind@Assets/_Game/Art/DesertEffects/Eau-Vent.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Complet70/Herbe-Bleue.prefab | Regular
+  Herbe-Bleue | SpriteRenderer | SkyIsLimit/2D/Grass Wind@Assets/_Game/Art/DesertEffects/Herbes-Vent-Eclairees.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Complet70/Herbe-Doree.prefab | Regular
+  Herbe-Doree | SpriteRenderer | SkyIsLimit/2D/Grass Wind@Assets/_Game/Art/DesertEffects/Herbes-Vent-Eclairees.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Complet70/Rocher-Allonge.prefab | Regular
+  Rocher-Allonge | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-Allonge/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Rocher-Dalles.prefab | Regular
+  Rocher-Dalles | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-Dalles/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Rocher-Fendu.prefab | Regular
+  Rocher-Fendu | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-Fendu/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Rocher-Groupe.prefab | Regular
+  Rocher-Groupe | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-Groupe/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Rocher-Haut.prefab | Regular
+  Rocher-Haut | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-Haut/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Rocher-Petit.prefab | Regular
+  Rocher-Petit | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-Petit/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Rocher-Plat.prefab | Regular
+  Rocher-Plat | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-Plat/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Rocher-Stratifie.prefab | Regular
+  Rocher-Stratifie | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-Stratifie/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Complet70/Succulente.prefab | Regular
+  Succulente | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-01-Parasol.prefab | Regular
+  Arbre-01-Parasol | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-01-Parasol/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-02-Fourchu.prefab | Regular
+  Arbre-02-Fourchu | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-02-Fourchu/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-03-Incline.prefab | Regular
+  Arbre-03-Incline | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-03-Incline/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-04-Jeune.prefab | Regular
+  Arbre-04-Jeune | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-04-Jeune/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-05-Ancien.prefab | Regular
+  Arbre-05-Ancien | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-05-Ancien/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-06-Entrelace.prefab | Regular
+  Arbre-06-Entrelace | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-06-Entrelace/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-07-Haut.prefab | Regular
+  Arbre-07-Haut | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-07-Haut/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-08-Courbe.prefab | Regular
+  Arbre-08-Courbe | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-08-Courbe/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-09-Racines.prefab | Regular
+  Arbre-09-Racines | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-09-Racines/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-10-Etage.prefab | Regular
+  Arbre-10-Etage | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Arbre-10-Etage/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-Xeno.prefab | Regular
+  Visuel | SpriteRenderer | SkyIsLimit/2D/Tree Wind@Assets/_Game/Art/DesertTrees/Feuillage-Vent.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Arbre-Xeno/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Balise.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Balise/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Caisse.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Caisse/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-01-Front-A.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Falaise-01-Front-A/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-02-Front-B.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Falaise-02-Front-B/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-03-Angle-NO.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Falaise-03-Angle-NO/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-04-Angle-NE.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Falaise-04-Angle-NE/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-05-Retour-O.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Falaise-05-Retour-O/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-06-Retour-E.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Falaise-06-Retour-E/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-07-Angle-SO.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Falaise-07-Angle-SO/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-08-Angle-SE.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Falaise-08-Angle-SE/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-09-Renfoncement.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Falaise-09-Renfoncement/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-10-Terminaison.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Falaise-10-Terminaison/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-Angle.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Falaise-Angle/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-Crete.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Falaise-Crete/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-Large.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Falaise-Large/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Falaise-Pente.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Falaise-Pente/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Grotte.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Grotte/PolygonCollider2D trigger=False
+  Collision=Grotte/PolygonCollider2D trigger=False
+  Collision=Grotte/BoxCollider2D trigger=False
+  Casters=3
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Piliers.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Piliers/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Plante-01-Herbe-Doree.prefab | Regular
+  Plante-01-Herbe-Doree | SpriteRenderer | SkyIsLimit/2D/Grass Wind@Assets/_Game/Art/DesertEffects/Herbes-Vent-Eclairees.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Plante-02-Herbe-Bleue.prefab | Regular
+  Plante-02-Herbe-Bleue | SpriteRenderer | SkyIsLimit/2D/Grass Wind@Assets/_Game/Art/DesertEffects/Herbes-Vent-Eclairees.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Plante-03-Buisson-Sec.prefab | Regular
+  Plante-03-Buisson-Sec | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Plante-04-Succulente.prefab | Regular
+  Plante-04-Succulente | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Plante-05-Epineux.prefab | Regular
+  Plante-05-Epineux | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Plante-06-Roseaux.prefab | Regular
+  Plante-06-Roseaux | SpriteRenderer | SkyIsLimit/2D/Grass Wind@Assets/_Game/Art/DesertEffects/Herbes-Vent-Eclairees.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Plante-07-Cactus-Bas.prefab | Regular
+  Plante-07-Cactus-Bas | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Plante-08-Herbe-Claire.prefab | Regular
+  Plante-08-Herbe-Claire | SpriteRenderer | SkyIsLimit/2D/Grass Wind@Assets/_Game/Art/DesertEffects/Herbes-Vent-Eclairees.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Plante-09-Cactus-Branche.prefab | Regular
+  Plante-09-Cactus-Branche | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Plante-10-Buisson-Courbe.prefab | Regular
+  Plante-10-Buisson-Courbe | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-01-Stratifie.prefab | Regular
+  Rocher-01-Stratifie | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-01-Stratifie/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-02-Etage.prefab | Regular
+  Rocher-02-Etage | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-02-Etage/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-03-Fendu.prefab | Regular
+  Rocher-03-Fendu | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-03-Fendu/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-04-Dalle.prefab | Regular
+  Rocher-04-Dalle | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-04-Dalle/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-05-Groupe.prefab | Regular
+  Rocher-05-Groupe | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-05-Groupe/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-06-Colonne.prefab | Regular
+  Rocher-06-Colonne | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-06-Colonne/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-07-Massif.prefab | Regular
+  Rocher-07-Massif | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-07-Massif/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-08-Double.prefab | Regular
+  Rocher-08-Double | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-08-Double/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-09-Erode.prefab | Regular
+  Rocher-09-Erode | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-09-Erode/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-10-Eboulis.prefab | Regular
+  Rocher-10-Eboulis | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rocher-10-Eboulis/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-Bas.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Rocher-Bas/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Rocher-Haut.prefab | Regular
+  Visuel | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Rocher-Haut/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/plante - herbe.prefab | Regular
+  Visuel | SpriteRenderer | SkyIsLimit/2D/Grass Wind@Assets/_Game/Art/DesertEffects/Herbes-Vent-Eclairees.mat
+  Collision=Visuel/EdgeCollider2D trigger=False
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Grotte70/Arche-Rocheuse.prefab | Regular
+  Arche-Rocheuse | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Casters=2
+Assets/_Game/Prefabs/DesertModular/Grotte70/Colonne-Brisee.prefab | Regular
+  Colonne-Brisee | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Colonne-Brisee/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Grotte70/Dalle-Inclinee.prefab | Regular
+  Dalle-Inclinee | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Dalle-Inclinee/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Grotte70/Dune-Basse.prefab | Regular
+  Dune-Basse | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Grotte70/Eboulis.prefab | Regular
+  Eboulis | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Casters=0
+Assets/_Game/Prefabs/DesertModular/Grotte70/Fleches-de-Gres.prefab | Regular
+  Fleches-de-Gres | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Fleches-de-Gres/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Grotte70/Pilier-Stratifie.prefab | Regular
+  Pilier-Stratifie | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Pilier-Stratifie/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Grotte70/Rochers-Groupes.prefab | Regular
+  Rochers-Groupes | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Lit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat
+  Collision=Rochers-Groupes/CapsuleCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-Xeno-Elance.prefab | Variant
+  Visuel | SpriteRenderer | SkyIsLimit/2D/Tree Wind@Assets/_Game/Art/DesertTrees/Feuillage-Vent.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Arbre-Xeno-Elance/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-Xeno-Fourchu.prefab | Variant
+  Visuel | SpriteRenderer | SkyIsLimit/2D/Tree Wind@Assets/_Game/Art/DesertTrees/Feuillage-Vent.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Arbre-Xeno-Fourchu/PolygonCollider2D trigger=False
+  Casters=1
+Assets/_Game/Prefabs/DesertModular/Exterieur70/Arbre-Xeno-Parasol.prefab | Variant
+  Visuel | SpriteRenderer | SkyIsLimit/2D/Tree Wind@Assets/_Game/Art/DesertTrees/Feuillage-Vent.mat
+  Ombre de contact | SpriteRenderer | Universal Render Pipeline/2D/Sprite-Unlit-Default@Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat
+  Collision=Arbre-Xeno-Parasol/PolygonCollider2D trigger=False
+  Casters=1
+SCENE LIGHT Global Light 2D Global intensity=0,8 shadows=True strength=0,75
+SCENE LIGHT Light 2D Point intensity=0,65 shadows=True strength=0,75

@@ -1,0 +1,27 @@
+PASS Scène de test : désert natif chargé
+PASS Test direct : objectif de grotte disponible après le briefing
+PASS Trois Tilemaps enregistrées : sable, chemin, dalles
+PASS Aucune illustration de désert utilisée comme fond
+PASS Trois rencontres et identités uniques conservées
+PASS Chaque décor possède sa collision et un sprite persistant
+PASS Décors enregistrés comme instances de prefabs réutilisables
+PASS ground-atlas : import Point sans mipmaps ni compression
+PASS cliff-atlas : import Point sans mipmaps ni compression
+PASS prop-atlas : import Point sans mipmaps ni compression
+PASS trail-patch : import Point sans mipmaps ni compression
+PASS beacon : import Point sans mipmaps ni compression
+PASS Caméra sur la grille 640×360 à 32 PPU
+PASS Post-traitement désactivé sur le désert
+PASS Emplacement de peinture temporaire libre
+PASS Peinture : bord droit raccordé automatiquement
+PASS Effacement : voisin actualisé automatiquement
+PASS Point de départ libre
+PASS Arbre : collision limitée au tronc
+PASS Marche contre le tronc : arrêt près de sa base
+PASS Aucune pénétration du collider du tronc
+PASS Passage derrière la couronne libre
+PASS Traversée derrière le feuillage avec la physique du joueur
+PASS Empreinte du tronc bloquante
+PASS Déplacer l'arbre déplace sa collision, sans rectangle invisible restant
+PASS Entrée de grotte libre entre ses piliers
+PASS Validation du kit, des tuiles et des collisions terminée sans erreur Unity

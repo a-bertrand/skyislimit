@@ -1,0 +1,3 @@
+PASS Trois découpes assemblées dans Asterion et la scène ouverte.
+PASS Collision, identité et taille de la navette conservées.
+Sauvegarde des éditions précédentes : Assets/_Game/Scenes/Backups/Avant-assemblage-20261101-162803.unity

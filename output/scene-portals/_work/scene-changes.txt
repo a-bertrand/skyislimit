@@ -1,0 +1,10 @@
+Desert added=9 removed=0 changed=4
+--- !u!20 &185555361 Camera:
+--- !u!4 &1089100413 Transform:
+--- !u!4 &1202152669 Transform:
+--- !u!1660057539 &9223372036854775807 SceneRoots:
+Desert - Grotte added=9 removed=0 changed=4
+--- !u!114 &552178867 MonoBehaviour:
+--- !u!20 &552178869 Camera:
+--- !u!114 &1427196370 MonoBehaviour:
+--- !u!1660057539 &9223372036854775807 SceneRoots:

@@ -1,0 +1,38 @@
+PASS Désert chargé sans erreur
+PASS Sable, empreintes et cinq arbres présents dans le niveau
+PASS Un seul profil partagé entre les trois effets
+PASS Empreinte réutilisable, persistante et sans collision
+PASS Shader compilé : DriftingSand.shader
+PASS Shader compilé : Footprint.shader
+PASS Shader compilé : TreeWind.shader
+PASS Grains de sable : déplacement réel dans le sens du vent
+PASS Voiles de sable : déplacement réel dans le sens du vent
+PASS Rafales variables et synchronisées entre arbres et sable
+PASS Inverser le vent inverse le sable déjà en mouvement
+PASS Couloir de marche libre sur le sable
+PASS Déplacement réel du personnage jusqu'à 11,8
+PASS La marche produit des empreintes selon la distance parcourue
+PASS Toutes les traces sont sur un sol autorisé
+PASS Alternance visible des pieds gauche et droit
+PASS Aucune empreinte ajoutée à l'arrêt
+PASS Empreintes effectivement visibles dans le rendu (2271 pixels)
+PASS Feuillage rendu dans le sens du vent : calme=952,44, droite=956,39, gauche=948,07
+PASS Pause : sable immobile et empreintes conservées
+PASS Dalles identifiées comme surface sans empreintes
+PASS Déplacement réel du personnage jusqu'à 5,9
+PASS Marcher sur les dalles ne laisse aucune trace de sable
+PASS Destination de téléportation libre
+PASS Téléportation : aucune ligne artificielle d'empreintes
+PASS Les traces disparaissent sous l'érosion du vent
+PASS Désactiver l'effet vide les particules
+PASS Réactiver l'effet relance le sable
+PASS Animation : positions et colliders des décors inchangés
+PASS Profil enregistré inchangé après les tests
+PASS Collision personnalisée du modèle inchangée après les effets
+PASS Falaise : point de tri à l'intérieur de l'emprise au sol
+PASS Joueur devant le côté droit de la falaise, hors collision
+PASS Rendu devant : personnage intégralement visible malgré le bord remontant
+PASS Ancien tri reproduit : le corps était masqué à tort
+PASS Joueur derrière la falaise, hors collision
+PASS Rendu derrière : la falaise masque correctement la partie basse du personnage
+PASS Vérification terminée sans erreur Unity

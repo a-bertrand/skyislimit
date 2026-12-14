@@ -1,0 +1,10 @@
+PASS
+ImportedTexture=3500x3080
+SpriteRects=2200
+SpriteSize=70x70
+PixelsPerUnit=70
+WorldSize=1x1
+Filter=Point
+Compression=None
+Mipmaps=False
+MaxSize=4096

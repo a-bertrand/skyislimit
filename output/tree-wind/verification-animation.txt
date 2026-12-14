@@ -1,0 +1,27 @@
+PASS Shader de vent compilé sans erreur
+PASS Arbre Parasol : vrai Prefab Variant
+PASS Arbre Parasol : hérite du modèle Xeno commun
+PASS Arbre Parasol : collision héritée intacte
+PASS Arbre Fourchu : vrai Prefab Variant
+PASS Arbre Fourchu : hérite du modèle Xeno commun
+PASS Arbre Fourchu : collision héritée intacte
+PASS Arbre Elance : vrai Prefab Variant
+PASS Arbre Elance : hérite du modèle Xeno commun
+PASS Arbre Elance : collision héritée intacte
+PASS Les cinq arbres du désert utilisent les trois variantes
+PASS Les trois arbres partagent le même profil de vent
+PASS Une caméra active dans la démonstration
+PASS Parasol : mouvement du feuillage visible dans le rendu (10065 pixels)
+PASS Parasol : base du tronc visuellement immobile
+PASS Parasol : Transform et collision immobiles pendant l'animation
+PASS Fourchu : mouvement du feuillage visible dans le rendu (12946 pixels)
+PASS Fourchu : base du tronc visuellement immobile
+PASS Fourchu : Transform et collision immobiles pendant l'animation
+PASS Elance : mouvement du feuillage visible dans le rendu (9511 pixels)
+PASS Elance : base du tronc visuellement immobile
+PASS Elance : Transform et collision immobiles pendant l'animation
+PASS Le vent se fige avec la pause du jeu
+PASS Désactiver le composant arrête le vent sans matériau dupliqué
+PASS Désactiver le composant arrête le vent sans matériau dupliqué
+PASS Désactiver le composant arrête le vent sans matériau dupliqué
+PASS Animation, héritage des variantes et collisions vérifiés sans erreur Unity

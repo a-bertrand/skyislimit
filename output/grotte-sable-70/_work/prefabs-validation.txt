@@ -1,0 +1,17 @@
+PASS
+Fleches-de-Gres=PASS
+Pilier-Stratifie=PASS
+Rochers-Groupes=PASS
+Dalle-Inclinee=PASS
+Eboulis=PASS
+Colonne-Brisee=PASS
+Dune-Basse=PASS
+Arche-Rocheuse=PASS
+WholeSprites=8
+Prefabs=8
+SolidDecorations=5
+WalkThroughDecorations=3
+PixelsPerUnit=70
+Created=0
+ActiveScene=Desert
+DirtyStatePreserved=True

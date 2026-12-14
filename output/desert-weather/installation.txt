@@ -1,0 +1,2 @@
+PASS Vent, sable et empreintes utilisent le profil commun.
+PASS Géométrie et collisions des obstacles conservées.

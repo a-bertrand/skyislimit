@@ -1,0 +1,1172 @@
+fileFormatVersion: 2
+guid: 28e7c3cd0f94766449d8fb8fcd9bece7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6251517962077270187
+    second: cliff-atlas_0
+  - first:
+      213: -1230693743068221700
+    second: cliff-atlas_1
+  - first:
+      213: -2356730860733298295
+    second: cliff-atlas_2
+  - first:
+      213: -3510309732334784202
+    second: cliff-atlas_3
+  - first:
+      213: 7805482955141525138
+    second: cliff-atlas_4
+  - first:
+      213: 7480738641565562932
+    second: cliff-atlas_5
+  - first:
+      213: 1537566006675967114
+    second: cliff-atlas_6
+  - first:
+      213: -3174230850894515777
+    second: cliff-atlas_7
+  - first:
+      213: -910010564735154788
+    second: cliff-atlas_8
+  - first:
+      213: -6717268242231208487
+    second: cliff-atlas_9
+  - first:
+      213: -962592567033675645
+    second: cliff-atlas_10
+  - first:
+      213: 2176031720300894649
+    second: cliff-atlas_11
+  - first:
+      213: 297508398160218205
+    second: cliff-atlas_12
+  - first:
+      213: -1535424515151355810
+    second: cliff-atlas_13
+  - first:
+      213: 8235588901673405758
+    second: cliff-atlas_14
+  - first:
+      213: -4816673021766624926
+    second: cliff-atlas_15
+  - first:
+      213: -853221868564671903
+    second: cliff-atlas_16
+  - first:
+      213: 4316400660108975063
+    second: cliff-atlas_17
+  - first:
+      213: -7887594967423276694
+    second: cliff-atlas_18
+  - first:
+      213: 6916789566507640422
+    second: cliff-atlas_19
+  - first:
+      213: 2098346338778663443
+    second: cliff-atlas_20
+  - first:
+      213: -4406882775658350474
+    second: cliff-atlas_21
+  - first:
+      213: 6280241527608259762
+    second: cliff-atlas_22
+  - first:
+      213: -604674258192636495
+    second: cliff-atlas_23
+  - first:
+      213: -4670635770829257043
+    second: cliff-atlas_24
+  - first:
+      213: -2223190270510862210
+    second: cliff-atlas_25
+  - first:
+      213: -5421074237087608612
+    second: cliff-atlas_26
+  - first:
+      213: -3736317189234403286
+    second: cliff-atlas_27
+  - first:
+      213: 4811148213460537035
+    second: cliff-atlas_28
+  - first:
+      213: 6305148795576104207
+    second: cliff-atlas_29
+  - first:
+      213: -1115444511572738336
+    second: cliff-atlas_30
+  - first:
+      213: -5130961185802543332
+    second: cliff-atlas_31
+  - first:
+      213: -4200162830111992693
+    second: cliff-atlas_32
+  - first:
+      213: 8372303344497780091
+    second: cliff-atlas_33
+  - first:
+      213: 5310014001661931259
+    second: cliff-atlas_34
+  - first:
+      213: -3274882318072956992
+    second: cliff-atlas_35
+  - first:
+      213: -5936644589181430757
+    second: cliff-atlas_36
+  - first:
+      213: 1574674125832617742
+    second: cliff-atlas_37
+  - first:
+      213: -5465492314708153845
+    second: cliff-atlas_38
+  - first:
+      213: 6752686385648946055
+    second: cliff-atlas_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cliff-atlas_0
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 1028
+        width: 238
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f096319852e39a0800000000000000
+      internalID: -6251517962077270187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_1
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1026
+        width: 68
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe6f19af82bbeee0800000000000000
+      internalID: -1230693743068221700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_2
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 489
+        width: 465
+        height: 695
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9898ac6c4c53b4fd0800000000000000
+      internalID: -2356730860733298295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_3
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1125
+        width: 69
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631b69895efd84fc0800000000000000
+      internalID: -3510309732334784202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_4
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 497
+        width: 298
+        height: 735
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ea3997465a25c60800000000000000
+      internalID: 7805482955141525138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_5
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1170
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438bd0ce82ce0d760800000000000000
+      internalID: 7480738641565562932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_6
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1175
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c03aef228865510800000000000000
+      internalID: 1537566006675967114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_7
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1166
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1b851ebddd2f3d0800000000000000
+      internalID: -3174230850894515777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_8
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1142
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95cb1b763efe53f0800000000000000
+      internalID: -910010564735154788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_9
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1091
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5dbc09f1877c2a0800000000000000
+      internalID: -6717268242231208487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_10
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 1105
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380c68a092f24a2f0800000000000000
+      internalID: -962592567033675645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_11
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1092
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9548c0251d23e10800000000000000
+      internalID: 2176031720300894649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_12
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1110
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d580906df46f02400800000000000000
+      internalID: 297508398160218205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_13
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1076
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e502afad98311bae0800000000000000
+      internalID: -1535424515151355810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_14
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1100
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d8468d870ba4270800000000000000
+      internalID: 8235588901673405758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_15
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1095
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2699462186db72db0800000000000000
+      internalID: -4816673021766624926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_16
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1094
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1629b992b3fb824f0800000000000000
+      internalID: -853221868564671903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_17
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1066
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db9e06f78fe6eb30800000000000000
+      internalID: 4316400660108975063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_18
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1068
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69a39ada22a98290800000000000000
+      internalID: -7887594967423276694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_19
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 1071
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666e0d9c67f5dff50800000000000000
+      internalID: 6916789566507640422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_20
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1014
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ac4aaa0e2de1d10800000000000000
+      internalID: 2098346338778663443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_21
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1046
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678b816d67b97d2c0800000000000000
+      internalID: -4406882775658350474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 785
+        width: 7
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b43fbc2566e72750800000000000000
+      internalID: 6280241527608259762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_23
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 467
+        width: 544
+        height: 500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5ea9347f3cb97f0800000000000000
+      internalID: -604674258192636495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_24
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 536
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da64d7433819e2fb0800000000000000
+      internalID: -4670635770829257043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_25
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 535
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70781a5a34a521e0800000000000000
+      internalID: -2223190270510862210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_26
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 546
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd01f5514b974c4b0800000000000000
+      internalID: -5421074237087608612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_27
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 519
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a285f7fef4fe52cc0800000000000000
+      internalID: -3736317189234403286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_28
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 529
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce02114fc1a4c240800000000000000
+      internalID: 4811148213460537035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_29
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 529
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05bb486c63608750800000000000000
+      internalID: 6305148795576104207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_30
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 495
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee3c0960252580f0800000000000000
+      internalID: -1115444511572738336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_31
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 505
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f1ceb8cf92bc8b0800000000000000
+      internalID: -5130961185802543332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_32
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 497
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b841060d82606b5c0800000000000000
+      internalID: -4200162830111992693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_33
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 475
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75ea909885603470800000000000000
+      internalID: 8372303344497780091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_34
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 480
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfee861d995f0b940800000000000000
+      internalID: 5310014001661931259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_35
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 487
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7bd0ef1e74d82d0800000000000000
+      internalID: -3274882318072956992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_36
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 467
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b149818233dcc9da0800000000000000
+      internalID: -5936644589181430757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_37
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 31
+        width: 760
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f704346cd5ad510800000000000000
+      internalID: 1574674125832617742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_38
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 469
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a613b72bba624b0800000000000000
+      internalID: -5465492314708153845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cliff-atlas_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 520
+        height: 468
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78bc8309d7c56bd50800000000000000
+      internalID: 6752686385648946055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cliff-atlas_0: -6251517962077270187
+      cliff-atlas_1: -1230693743068221700
+      cliff-atlas_10: -962592567033675645
+      cliff-atlas_11: 2176031720300894649
+      cliff-atlas_12: 297508398160218205
+      cliff-atlas_13: -1535424515151355810
+      cliff-atlas_14: 8235588901673405758
+      cliff-atlas_15: -4816673021766624926
+      cliff-atlas_16: -853221868564671903
+      cliff-atlas_17: 4316400660108975063
+      cliff-atlas_18: -7887594967423276694
+      cliff-atlas_19: 6916789566507640422
+      cliff-atlas_2: -2356730860733298295
+      cliff-atlas_20: 2098346338778663443
+      cliff-atlas_21: -4406882775658350474
+      cliff-atlas_22: 6280241527608259762
+      cliff-atlas_23: -604674258192636495
+      cliff-atlas_24: -4670635770829257043
+      cliff-atlas_25: -2223190270510862210
+      cliff-atlas_26: -5421074237087608612
+      cliff-atlas_27: -3736317189234403286
+      cliff-atlas_28: 4811148213460537035
+      cliff-atlas_29: 6305148795576104207
+      cliff-atlas_3: -3510309732334784202
+      cliff-atlas_30: -1115444511572738336
+      cliff-atlas_31: -5130961185802543332
+      cliff-atlas_32: -4200162830111992693
+      cliff-atlas_33: 8372303344497780091
+      cliff-atlas_34: 5310014001661931259
+      cliff-atlas_35: -3274882318072956992
+      cliff-atlas_36: -5936644589181430757
+      cliff-atlas_37: 1574674125832617742
+      cliff-atlas_38: -5465492314708153845
+      cliff-atlas_39: 6752686385648946055
+      cliff-atlas_4: 7805482955141525138
+      cliff-atlas_5: 7480738641565562932
+      cliff-atlas_6: 1537566006675967114
+      cliff-atlas_7: -3174230850894515777
+      cliff-atlas_8: -910010564735154788
+      cliff-atlas_9: -6717268242231208487
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

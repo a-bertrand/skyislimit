@@ -1,0 +1,9 @@
+PASS Nacre/Nacre_Outpost : 44 placements, 100 collisions.
+PASS Atelier/Nacre_Outpost : 45 placements, 100 collisions.
+PASS Atelier/Laboratoire : 6 placements, 59 collisions.
+PASS Atelier/NouvelleCarte : 1 placements, 55 collisions.
+PASS Atelier/Dessert : 10 placements, 67 collisions.
+PASS Expedition/Arche : 6 placements, 52 collisions.
+PASS Expedition/Asterion : 14 placements, 95 collisions.
+PASS Expedition/Grotte : 7 placements, 77 collisions.
+SUCCESS

@@ -1,0 +1,14 @@
+PASS
+Texture=1120x630
+SpriteRects=144
+PaintableTiles=109
+SpriteSize=70x70 pixels
+PixelsPerUnit=70
+WorldSize=1x1
+PaletteCellSize=1x1
+Filter=Point
+Compression=None
+Mipmaps=False
+Palette=Assets/_Game/Art/Palettes/Desert70.prefab
+ActiveScenePreserved=Desert
+DirtyStatePreserved=True

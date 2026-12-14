@@ -1,0 +1,3 @@
+PASS Trois variantes natives, dérivées d'Arbre-Xeno.
+PASS Collision de base, positions et collisions de la scène conservées.
+PASS Profil de vent partagé, démonstration enregistrée.

@@ -1,0 +1,94 @@
+PASS Démarrage de la mission dans l'Arche
+PASS Nouvelle session : quête et récompense vierges
+PASS Le mécanicien possède un dialogue
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Le médecin soigne le héros
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Départ verrouillé avant le briefing
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Proposition de quête sans acceptation involontaire
+PASS Quête acceptée auprès d'Ilyne
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Embarquer mène directement à la planète
+PASS Vaisseau posé présent sur la planète
+PASS Retour anticipé autorisé, quête conservée
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Remise sans relique refusée
+PASS Asterion : contact physique déclenche la bonne rencontre
+PASS Asterion : défaite jouée avec garde
+PASS Retour de combat dans le bon lieu : Asterion
+PASS Défaite : monstre toujours présent
+PASS Nombre de monstres cohérent après le combat
+PASS Défaite : soin complet
+PASS Défaite : retour au départ de la carte
+PASS Défaite : quête conservée
+PASS Asterion : contact physique déclenche la bonne rencontre
+PASS Asterion : victoire par attaques jouées
+PASS Retour de combat dans le bon lieu : Asterion
+PASS Rencontre mémorisée comme vaincue
+PASS Nombre de monstres cohérent après le combat
+PASS PV de victoire conservés
+PASS Position de victoire conservée
+PASS Asterion : contact physique déclenche la bonne rencontre
+PASS Asterion : victoire par attaques jouées
+PASS Retour de combat dans le bon lieu : Asterion
+PASS Rencontre mémorisée comme vaincue
+PASS Nombre de monstres cohérent après le combat
+PASS PV de victoire conservés
+PASS Position de victoire conservée
+PASS Asterion : contact physique déclenche la bonne rencontre
+PASS Asterion : victoire par attaques jouées
+PASS Retour de combat dans le bon lieu : Asterion
+PASS Rencontre mémorisée comme vaincue
+PASS Nombre de monstres cohérent après le combat
+PASS PV de victoire conservés
+PASS Position de victoire conservée
+PASS Vaisseau posé : soin gratuit après les combats
+PASS Rester sur la planète après le soin du vaisseau
+PASS Passage de la planète vers la grotte
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Relique inaccessible tant que les monstres de la grotte vivent
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Borne de grotte : soin accessible
+PASS Grotte : contact physique déclenche la bonne rencontre
+PASS Grotte : victoire par attaques jouées
+PASS Retour de combat dans le bon lieu : Grotte
+PASS Rencontre mémorisée comme vaincue
+PASS Nombre de monstres cohérent après le combat
+PASS PV de victoire conservés
+PASS Position de victoire conservée
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Borne de grotte : soin accessible
+PASS Grotte : contact physique déclenche la bonne rencontre
+PASS Grotte : victoire par attaques jouées
+PASS Retour de combat dans le bon lieu : Grotte
+PASS Rencontre mémorisée comme vaincue
+PASS Nombre de monstres cohérent après le combat
+PASS PV de victoire conservés
+PASS Position de victoire conservée
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Borne de grotte : soin accessible
+PASS Grotte : contact physique déclenche la bonne rencontre
+PASS Grotte : victoire par attaques jouées
+PASS Retour de combat dans le bon lieu : Grotte
+PASS Rencontre mémorisée comme vaincue
+PASS Nombre de monstres cohérent après le combat
+PASS PV de victoire conservés
+PASS Position de victoire conservée
+PASS Fragment récupéré après la dernière victoire
+PASS La relique disparaît après collecte même si son GameObject a été renommé
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Collecte répétée sans duplication de la récompense
+PASS Retour de la grotte vers le désert
+PASS Monstres extérieurs vaincus toujours absents
+PASS Retour à l'Arche avec le fragment
+PASS Remise à Ilyne : mission accomplie et 120 crédits
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Récompense accordée une seule fois
+PASS Rejouer restaure le début et la quête
+PASS Rejouer restaure les PV
+PASS Dialogue refermé sans bloquer l'exploration
+PASS Rejouer fait réapparaître les monstres de la planète
+PASS Parcours terminé sans erreur Unity

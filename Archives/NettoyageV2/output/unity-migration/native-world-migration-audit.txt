@@ -1,0 +1,1 @@
+PASS 133 placements : types, positions, niveaux et identifiants identiques à l'archive avant migration.

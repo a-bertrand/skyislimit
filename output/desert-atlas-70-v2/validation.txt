@@ -1,0 +1,14 @@
+PASS - dimensions et placement
+Delivery=source-70x70.png
+Source=source.png
+Dimensions=1120x630
+Cell=70x70
+Grid=16x9
+Offset=0
+Padding=0
+OccupiedCells=109
+Colors=127896
+UnusedTransitionCells=transparent
+GroundAndWaterOpacity=pass
+Art=source artwork retained, no palette quantization
+AutotileSeams=not certified for arbitrary combinations

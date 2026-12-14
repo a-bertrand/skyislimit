@@ -1,0 +1,7336 @@
+fileFormatVersion: 2
+guid: ace89466a19bc3e43b9ac2b0ed1f0aa9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9070413391712894985
+    second: desert-ground-path-v1_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 70
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: desert-ground-path-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffb10dc31b6f1280800000000000000
+      internalID: -9070413391712894985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8011937898e9bf64fb0ab1a4513eab7b
+      internalID: -1935476417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: febdd324763dd0b41ae8500d1e6b742f
+      internalID: -133797840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_3
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a1360f1868b369448ae13405af4f47b
+      internalID: -2077144015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_4
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97de051ef78a31d4696bfaa0d83dcaef
+      internalID: 1704638265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_5
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35fb4ba5a9dc1e449868d0404c88c269
+      internalID: -352344956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_6
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a78f8e08f27970b4d9d9334ebcf4bdf6
+      internalID: 1176221151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_7
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 654278b86bc16424c84c3399b61d54a7
+      internalID: 738522143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_8
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63fcb8591fbf2d14d9fd06f3ef0c419f
+      internalID: -89302408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_9
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eece80098cd56344fa805bd8d530764a
+      internalID: -1699534328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_10
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ff8ed7dfe49f6041a025baecccd64a3
+      internalID: -1539871738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_11
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b75cfe1d9872fb247b3fbfd7e0fbc3a8
+      internalID: 1379572475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_12
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eda240bf01c9e3f4eba9f3fc086f7351
+      internalID: 1336313568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_13
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3158ca505aefb7e4993f1ae553cec6d3
+      internalID: 671023394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_14
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68b5b4af9a8ad9b478497aa060be1beb
+      internalID: -1238783734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_15
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1332
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 396bc22476b26314291cdb1cb1de0693
+      internalID: 450470337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b618618e6431aa4fbdf439ab5ab503f
+      internalID: 1574197405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_17
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5749384271382674b81ca5c6a708d9e1
+      internalID: -44655461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_18
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a81aa354a28099d4fb21cd2b6e97f405
+      internalID: 1150392109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_19
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f8a62319a38d77499d85ce5054633af
+      internalID: 2094080547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_20
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ef179f317ebbf846a2422b29815e26d
+      internalID: 1589297400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_21
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9edebb5110bd2304dbbbc920f13db31b
+      internalID: 1394011450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_22
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3f32353a30d5994d96f1279cdc7b6e7
+      internalID: -1139659877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_23
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 694816520dc909349b60c287e20c24a0
+      internalID: 1220223149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_24
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf5926a2aed68694d92f7987ad4b0e05
+      internalID: 1580355462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_25
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce0be029c323f0544a28270aa7178de7
+      internalID: 132800622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_26
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e15f7321daa6664dbe29b6afc8c79c1
+      internalID: -1809844068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_27
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df7573ec7efe2f84db5178d7cd9ad933
+      internalID: -1029985021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_28
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa3c0213b1301ec4d8b1956907bf50a5
+      internalID: -753292191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_29
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966d35a1f9676d948aa086d1c39afd4e
+      internalID: 1663958878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_30
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dac97528b742d9a49a865e868802f35f
+      internalID: -638209073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_31
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1262
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e07cc6d619a5ab54ead96d441c1b0158
+      internalID: 1230749840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bdcae1f1a8878346baa82c73f8f411c
+      internalID: 1922860470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_33
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9108038fbe244a4abb6014a98e6b2a9
+      internalID: 1282686368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_34
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b30edb0b9be59ad44941e2c34ee43b0d
+      internalID: 1321754678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_35
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 647dfa6e48b73e24c96ec86c84f39ae1
+      internalID: 403163342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_36
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6358f3a4e4f5ea34fae42adcf82cf104
+      internalID: 221371676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_37
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3fdb77aebdb291438c512f411555a46
+      internalID: -1844865948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_38
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed41979c342acff48a6852221aa3ee37
+      internalID: -493114508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_39
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a3a1202b2c64d4aac1cfbca8cdf0ec
+      internalID: 453670308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_40
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3692f5632ed66b34592a7aab47b07a9d
+      internalID: 913209040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_41
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab1a625740aed0c4fa273601364c4b31
+      internalID: -2051694338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_42
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a453710175aa6fb4687857df6aa1e586
+      internalID: 1300763533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_43
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad93b4f7fcd299342bdf16a9fe6103dd
+      internalID: -1856604960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_44
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9bcd60be4150a54f97e877712bdc11c
+      internalID: -1349031488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_45
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a39c43291368a94408a1d58fc67ed019
+      internalID: 147514711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_46
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcd6d742b8349aa4d945837bd8752c50
+      internalID: 675245110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_47
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1192
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f38acce78bd14e4eaf2d2ab85f81177
+      internalID: -903788324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66fd4f573e880324e96656da548e2799
+      internalID: 1111491790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_49
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cd7287a6a11e61479d37386eff99d6a
+      internalID: -1526224404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_50
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed8483db6aeaeb848a5cccfd4c81e852
+      internalID: -1915256084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_51
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bde51504a2428da42a25f65077de8170
+      internalID: 554748160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_52
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02e6fdf5a0f03a4489ba8549552f3776
+      internalID: 1264451495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_53
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14d04280efdc3a349b220ce14fd0875b
+      internalID: -491824350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_54
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3137112663bfc3b418a20038b907d395
+      internalID: 1127804487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_55
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f8ccd8038d33a45b0fc7b7008e22a8
+      internalID: 217495699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_56
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 923fe4edae134734b9a9159ce0991239
+      internalID: -1555555514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_57
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e51bd3113a385fe4298dc671d2887321
+      internalID: 1396195386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_58
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a16dff4a4b858e342871c5dd5ede453d
+      internalID: -11783975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_59
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 216e46991b7ad8a4d80fbec16b14c758
+      internalID: 28268764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_60
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35094ec1bd1e46e4db2e939c8d982106
+      internalID: -1041157995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_61
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35740c3fc75076846971b56fe4eef0f9
+      internalID: -734487733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_62
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b7adad8ef5893847a16ab63632ae681
+      internalID: 1629331051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_63
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1122
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b79e0d3d432db24aa2c5e6d88f7bf46
+      internalID: -605338726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc7929dc941cc92498cfedfefbf10f90
+      internalID: -1492586361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_65
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e671ff4a40b177046b9cafc18460d0e3
+      internalID: -1099975580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_66
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8229adac860ca34f970c28ae4a20116
+      internalID: 1910755527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_67
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a99be553a585f5e4bbff1db92a685144
+      internalID: -901709803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_68
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 385858e57bf7a9c469addf7ccb6f66b0
+      internalID: 1450301874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_69
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ce0771f550a9a042a45dc18d63f4f2c
+      internalID: 1305065722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_70
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03858a86fae7c5b43a055db23467e56e
+      internalID: -2026624781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_71
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51642fea753f69e44add0df15ec26e8f
+      internalID: -1796822969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_72
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3253690ab9f30484a80cebeb1d315217
+      internalID: -1500169793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_73
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 671478fe141178644a52e9afdbf5bec4
+      internalID: -484971882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_74
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92bfb91e23f256c40a94349c09d40ba6
+      internalID: 482616975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_75
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef678dd925aaede4cb10c5c69aba9946
+      internalID: -1354468591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_76
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d808c426bfcdb7f48bb540774af25f79
+      internalID: 982134734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_77
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce6b7da05370c954c942665df41d1b4b
+      internalID: 1266514906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_78
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eb4d89b7999ef14abdb41360e9add25
+      internalID: 1910497710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_79
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1052
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ce57e6da5fca0c408f13c24ddba0e53
+      internalID: -1117612390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c58f0a3f53e1ec945bbbbba96f1eed9a
+      internalID: -1295041594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_81
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ebfee519e35aa44da8adadb901bf922
+      internalID: -92106003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_82
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d8b420cecfef3a4d925d6803ffe7b7d
+      internalID: 1532385471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_83
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab5ebefd3f1b6f74283c7488e22a54f6
+      internalID: 881065709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_84
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 083a3d4c7ee99eb42b72d94848d90c95
+      internalID: 1305384817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_85
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 605b8fa8d835ced4d929b0f269aa3656
+      internalID: -1485354460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_86
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08b25caf36fc1d945add38a3ec13f02a
+      internalID: -753266700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_87
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e63831ea82e041b45afd820abb5c2529
+      internalID: 920139548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_88
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51ec74ad2e98c88499c53f2dce7b0b2e
+      internalID: 586625946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_89
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 856d97f92e4287c4da4d467f46a496c8
+      internalID: -1239156073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_90
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25a960e02cf22ea43ae083c3c63b33cc
+      internalID: 1017233283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_91
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c81305159abbf3e468b247f79e527c7a
+      internalID: -1160252766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_92
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ec91c735462b9a4188b847dbc8d609a
+      internalID: -1988833853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_93
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3533027de28fcc64da80a97807fc318f
+      internalID: 1437552824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_94
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eeb8a9ebd2522b498deac8ac452310c
+      internalID: -1189610701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_95
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 982
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b47b6370770e40d469c67d06dc9b6717
+      internalID: -1098858437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fab5ca73dc267494597c6b41231fab45
+      internalID: 40258773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_97
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4b8b8dbf81d4d84c9917a26a4ee57b5
+      internalID: -374242075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_98
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3700ae7ab8fca214eb693461265931d5
+      internalID: 750104328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_99
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bb660c44049706449d7eb691f7efec9
+      internalID: 2060189780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_100
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1127b9c885da3584daed272c02b2a285
+      internalID: -1884812708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_101
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d248f204de7ebe45827b1ece352409d
+      internalID: 901604591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_102
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2891ff4516e32ab4191ee9b433258f00
+      internalID: -197999643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_103
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8550db86a35fc5e4c9cb418d3e964025
+      internalID: -683261715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_104
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c482a5d3b61c3a42817e8aea5a8787d
+      internalID: -1458292474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_105
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 131ef7c50fb8f4e449206eedecf36f86
+      internalID: 797640151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_106
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9797bdf3b398e5e4783454ae5bf8e2c2
+      internalID: 1116353208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_107
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 566b083684311f04ebefdf3cb02f41a9
+      internalID: -877052316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_108
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1379f61e7a947245a7f31b728c5c7b6
+      internalID: -628315548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_109
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4dbdb471a0441541b4e4e645d44102f
+      internalID: -259551014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_110
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f9dd8a5ad19ec7469904ac50ca85282
+      internalID: -1790735903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_111
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 912
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d53972b6c3b8ad34fb556228f62d7a4e
+      internalID: -381119735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_112
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 550fffaa3dd001e478f05986a2d607c4
+      internalID: 723913811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_113
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86c301df9f4f14f4c96ab000897dd24c
+      internalID: 612503157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_114
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f78f4ed44921ecf4fadc12178141aa4f
+      internalID: 776438556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_115
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20119625b2258fc4c91810e3cbd8c6ff
+      internalID: 80435153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_116
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5e23f2f65b03f44a9cba890046b4762
+      internalID: -1074076125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_117
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d2171df1282dfb40a93e7d9f00f53b7
+      internalID: 1296910559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_118
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17a1a995fd0deb84895932cd388c48fa
+      internalID: -963134215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_119
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59b5b75c9c734954c98522fdf1d100ff
+      internalID: 357437195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_120
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c346329cb58e30a4088005da832d6b34
+      internalID: -1853366569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_121
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ea33e9c3f443074caaaaf8b023b5ee4
+      internalID: -527524329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_122
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2759822dcf494e7468614dd5cf5a1105
+      internalID: 1400456484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_123
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 555fd3027a7d95e4cb0c1868b2e7f7e4
+      internalID: 635568497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_124
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06919ed058327174a8cf174697bae3bf
+      internalID: -1254594602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_125
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab1178fd24075274e82c62d33c4804ef
+      internalID: 484278821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_126
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3244b97ce7f7e94cb6e4a3ba55dfb65
+      internalID: -1077202183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_127
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 842
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a325195b46c29144b5900239dc131f9
+      internalID: -1638343855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_128
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63ff1f66a4c4c22458a8206238eea8c7
+      internalID: -430361490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_129
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9506ee764d1a864491fa4eb2b450468
+      internalID: -66132468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_130
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30a36dd555e103f4d99a575179cb56ea
+      internalID: -981248004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_131
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03ae5d46207b1394e87f5f515a9240ba
+      internalID: 44050641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_132
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e402f2d397f84d84fbe810012261a06d
+      internalID: 1228904558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_133
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3450bc1255c7054a959d1691cf09511
+      internalID: 1516792848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_134
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d904747f8c047bf4c95643e8f299492a
+      internalID: 102916546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_135
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3686c6959a5a81458b1277cdbd8c1d1
+      internalID: 2023405688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_136
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbf8e041e0dcdf8409897e7ea0a7b09a
+      internalID: 190360575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_137
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf820570e0006a64384d8960020c7552
+      internalID: 1894451237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_138
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8da639511e47548aa13f4e39df7d04
+      internalID: -2086846690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_139
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4740838bf63a7848ab48786d00d2971
+      internalID: -17515008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_140
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5ac6b81ff08dde4ead0c672ef984ade
+      internalID: -1965588002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_141
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc85e317075407d45ac993d36e931e80
+      internalID: -2031660666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_142
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 772
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54751326dbb545e429076458c1617053
+      internalID: 1986210970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_143
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ed29eb8107536429f6ba5060195866
+      internalID: 602703091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_144
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b9c308a9a353c74a8b48d9180ba7005
+      internalID: 116527969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_145
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e0b36576b656964bbdf3ace084ff45f
+      internalID: 1192381652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_146
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4e787c40d8acbb4496776a3a9f096f5
+      internalID: -968865983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_147
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cdeeaf56e3c8cf46876cc9767d16848
+      internalID: -282563522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_148
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b77434d44edc0f149a31cb7d6df89298
+      internalID: -159433752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_149
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c5f39c9a278c2242aa8bb635b94b47c
+      internalID: 1199320678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_150
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62c6ee67f97c38246a07a0000a54e7de
+      internalID: 45849087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_151
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce92f9bb89a064e4190d35e0bbcf93ae
+      internalID: 908458490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_152
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d987ec897d1a854ca3c9a0d2ab82c9e
+      internalID: -165495252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_153
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eee9056413627cb43a161bf5ffa08d3a
+      internalID: -1073370105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_154
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4fd793a9bf139b49af95943513b5a97
+      internalID: -1068394997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_155
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16942456cd2df574e81c5b46f7a2bbbc
+      internalID: 806534312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_156
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 702
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c22faddae25baa4b8e6920c7938359e
+      internalID: -708678355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_157
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5c3f05d189bc2a468d0e1cdb7286800
+      internalID: -115210760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_158
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b1ee52eaf2a9b64aa11b9b4d36813fb
+      internalID: 743953622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_159
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d53b53dda58eb44cbd91d4c6affaea4
+      internalID: -1327590122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_160
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e16a13b872ef16b4bb83dfafda40678f
+      internalID: -1636895309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_161
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1d8e1e4fe2c95949980475bdf0564bc
+      internalID: 1069023910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_162
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36af55fb874c9534b88a172ed8d3c4c2
+      internalID: 748950293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_163
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8fa2e622cba4af4ebec190530a50981
+      internalID: -2145289058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_164
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73bc0b0654e269e4ba2f78705431047a
+      internalID: -356524356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_165
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d3f7cbc5bf170a468f31f0237c20e10
+      internalID: 1371145126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_166
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 892886a13951feb4eb63e4f88fae4afb
+      internalID: 1901626533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_167
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79f8633d4e7c44e4f98dd55037fd8b38
+      internalID: -121147489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_168
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04281fd4ed35a04499619fe7dbe6d90c
+      internalID: -1558986450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_169
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34c06461e6f6d3c49bd4803ec157edca
+      internalID: 1438924864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_170
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5278226b161f01b4bbe3abf2ff8f1e32
+      internalID: -2094707712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_171
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae2bb74cc252a454aa703a321783a17c
+      internalID: -1965700003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_172
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 632
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec9a88dbdad5ff4684ea0b5c145212d
+      internalID: 1639735831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_173
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d72219a666fd2314988ab5e10bd5ee62
+      internalID: 2111027650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_174
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecf77d1578c0222448eb5ba22990e760
+      internalID: -415452937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_175
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32268506b37646e4ca7d47a32d16c08a
+      internalID: 1775814322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_176
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3498d1455954ac34a85b51f8b1f0e49e
+      internalID: 1079159899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_177
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3715cd89707f6404bba31d350e0ffc4a
+      internalID: 1649799119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_178
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f3f75d0d21f644a9a8fa10b2f6048a
+      internalID: 1575806238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_179
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d682c504ba008df48864cc128a4d5877
+      internalID: -662966622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_180
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cdac16877fd3844dbafd3c507065ec7
+      internalID: -1298520845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_181
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9f06ef272ff66949bc1f168217d497d
+      internalID: 754887871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_182
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6d6d324bd98b1843aa40c6d1f5c621d
+      internalID: 199011470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_183
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca4d7d04a56d25a4485018761280d3ab
+      internalID: -1920758269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_184
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd5f5633df3e3a3459b8afb47adfd67c
+      internalID: -1061647228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_185
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 720216cf9bd4bbc4785db4b1e25f30ee
+      internalID: 1925073175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_186
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48d4720f3d27c4a499b5ec3b21a3b78f
+      internalID: 1996168104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_187
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96254d53f3602874e9e7e8593934e72f
+      internalID: -314234401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_188
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 562
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc1cabb157acce242a2e7b7b4d1d9eba
+      internalID: -781877726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_189
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3fad96797fe25d4d9c65f82e28e0f0a
+      internalID: -518068739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_190
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 917b011e18406194c833eb4c1ec971fc
+      internalID: 25479545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_191
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 064b0d643f0bf784aa047d690e324d8f
+      internalID: -1698827175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_192
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71831d43c72a61043a0d837ed933f57b
+      internalID: 1318183861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_193
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c8a5bfcd9338c74a893125275c75654
+      internalID: 1878247940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_194
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e7b7de980b37ca48900f27888079c89
+      internalID: 429165131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_195
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d1108fb6312d84182d7ae152c60ab3
+      internalID: 1656565176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_196
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7870be976a78bbe49b4514bbaf27afb3
+      internalID: -3108710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_197
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b73dc747fb17b1f47b5f5e1dac8ae4ed
+      internalID: 1280065537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_198
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6a428081d229434e8b3cbb3c65276f0
+      internalID: 704655863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_199
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca5463e041949aa409a1c18fa0bceb06
+      internalID: -647146958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_200
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61b1c5ac76a894147980c72587606b36
+      internalID: -1851285006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_201
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d2caeff6fbd8ff4aa9e25c276c56e56
+      internalID: 2124822010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_202
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21717837ecb44ff47bdfb2e757e4d72d
+      internalID: -263856910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_203
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 492
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f167e242e6f8b5f49b972bb11e5ab342
+      internalID: 2101189121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_204
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2de211cd109ae3f4dbb4ac95ad4dd79f
+      internalID: -730394960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_205
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eaa4f3111dc7b54389fe6765d2a23be
+      internalID: 14450843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_206
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c5e2e7400aaee48aade74bed0ae558
+      internalID: -160881369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_207
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1d3c6e8ea549f6428d1ae7ef436fa2f
+      internalID: 843398967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_208
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9632c59603c38f64a8ba2046a9ffc0f4
+      internalID: 1137238965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_209
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bc6046a1943f014bb853fa05785fb6d
+      internalID: -353282621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_210
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 382a5afb7dcacbd4588868ec3b0ae395
+      internalID: -680393470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_211
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4e1380535a478c4e85392dd6541736d
+      internalID: -242008112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_212
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d34f0c2c94aef1438bc9a3f20d861fd
+      internalID: -1784395842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_213
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37972715cae9e4b4aa26fa769d99df74
+      internalID: -1794980152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_214
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e418010c3c7e0c46afb7657b23419d6
+      internalID: -1279642967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_215
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e6575f2bd00b52458b14dd9aae1ebb3
+      internalID: 1622358753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_216
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44293a42e45041745851f057a0baa787
+      internalID: 1508759937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_217
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c26f0b28599ba4ca06b454417dda60
+      internalID: -205944606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_218
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 422
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e14a6b48d493e945829278912e554c8
+      internalID: 1330416536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_219
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03bc1da1f69514c4cbbeb9f4f92c3ec3
+      internalID: -1217680132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_220
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 179071bee0a51724baf57238f91dc63c
+      internalID: -1730522093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_221
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2da1011749f50a4690e2d60a6d545a0
+      internalID: -1300958292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_222
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 441bc4d7e0bce454f87733322882e2b0
+      internalID: -2123773285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_223
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e257473eb54bcb41b9a99f2242e6e71
+      internalID: -594207476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_224
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 808387a872d0d2544bd74e40bbc33b5d
+      internalID: -812948496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_225
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfef361e42e747348a87f8ab94f53cf3
+      internalID: -1464218174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_226
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf159eab4346700469aad8e758efa125
+      internalID: 1840505024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_227
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3906aedefc3d6d248afce9bd184935f9
+      internalID: 447845937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_228
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f8fe3f94bcc5944998935a60a952b94
+      internalID: 852168404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_229
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb221298f9b6bee4fbb4696a3a430a76
+      internalID: 481403632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_230
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cca18fc8d8aa4648bb6838fae16696f
+      internalID: 1265001168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_231
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b548c82bcf65fb44f851c14252a40fc6
+      internalID: 640815821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_232
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 352
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f380561a8a98459489dcc03baa3035ec
+      internalID: 81904049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_233
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 700755161d069264abf2f352d43dce54
+      internalID: 1155325845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_234
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3503c2ae9e7bbf24d9649f43971eb80a
+      internalID: 43683430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_235
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a9c927d6288ee04c9c381c7900edbaa
+      internalID: 157083700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_236
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 110bc5da390dcfd4f89f41b1e33a46ee
+      internalID: 600746267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_237
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 076506e26c3663c46a21e3174e7a17f0
+      internalID: 574628764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_238
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38b03bf35170258449dc5929c22af358
+      internalID: -1692835926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_239
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 265907adf1baed848964fe4e570374f1
+      internalID: 2105395856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_240
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f7978095631e0c4d9aa2d24f20f1cf0
+      internalID: -2106140161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_241
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e493fbdb371b363418028b33e56badfb
+      internalID: 202849694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_242
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aa98ba7c4ada2443910805ef3372c4b
+      internalID: 2097123972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_243
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e80067db69f90c84997abae12730d4b0
+      internalID: 273757591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_244
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f81d75a3b0441744e95785c68afe10f0
+      internalID: -759578474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_245
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48f52543331cea4499b0b269fd1e8502
+      internalID: -903972603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_246
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9094bbe41be93b4f90253067bbe1288
+      internalID: 192137795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_247
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d81679f47ba76324e9d0b045d62500dc
+      internalID: -521259691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_248
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 282
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddfc65f498798ea4897b4b6688b5b9a8
+      internalID: -185882304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_249
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a421cb4c1bdbca4393f99e5d1090e33
+      internalID: -1766180156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_250
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd50c8c0656ae5e4b8aca6677c8aefe6
+      internalID: -1477676766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_251
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49bd02da0bb2dd949bd6ff6a5f728ca3
+      internalID: 817845516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_252
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60fc85d5d104544698e8adb91d901e3
+      internalID: 32037152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_253
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45b011b5d9d9b3f4cade70485857903f
+      internalID: -771639024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_254
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8216273a849fa9448e81ae8b93aefdc
+      internalID: -50465284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_255
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a8776f16249f3c47b6a536079b3d6e6
+      internalID: 113981623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_256
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e95143a260f781d4f9d713bd4ae03060
+      internalID: -1509400521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_257
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10de1905ef92e5b4680d6c569e3bb5b0
+      internalID: 1131408116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_258
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24b5fb406de83d54d972ddb464c1cee9
+      internalID: 83810123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_259
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55d2ad18750c93d44a025a07509d2116
+      internalID: 2135992935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_260
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff9e038f4ee616d40a46ec5a67e5a873
+      internalID: 1658721785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_261
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89674420014fd9246831853d3dee6f98
+      internalID: 108971365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_262
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec729e0462b490b4ba33fea5e5354e96
+      internalID: 1055322273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_263
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2bc916fb996944aa4a84b7bdf8c063
+      internalID: 1840272159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_264
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 212
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9fd8ad206a4f3a4db5d9376d5944b63
+      internalID: -1454690497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_265
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317959945787b9c459395f4f6057ccfa
+      internalID: 1474513093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_266
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2c2d438aa8add64aaadebc8605041b0
+      internalID: -2053665188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_267
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a6403273246e7446a0c5d98f7097d33
+      internalID: -322824778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_268
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 432de9a0d04c9584b86730e4dcf6c9c7
+      internalID: 917039307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_269
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b17160a3d833a374fb25fd135cfc3b9f
+      internalID: -327589676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_270
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a8980d8b240c924db79288b775145bd
+      internalID: -1448398825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_271
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e0d051d51c4fbd4496b589c7a43aabc
+      internalID: -1518429112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_272
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc3e0c328b960e84b8100517be0b84c8
+      internalID: 1552088555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_273
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dc3a334a480d8b4bb2205512f95d15c
+      internalID: -1297092126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_274
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 679bc04697259d44ca446327af090cb3
+      internalID: 178440689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_275
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afd6089d000bf08409a4a8e4c9798e0d
+      internalID: 1228851022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_276
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68b33c9b96adcd644932d6e346243ed8
+      internalID: 342347591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_277
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05dfd63d0be8008418f719f64810b91d
+      internalID: 416235561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_278
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a10c863c352a4a49a077a9fbdda834d
+      internalID: -730904507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_279
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eddae888ae693e44b489cff587467ac
+      internalID: -1267532702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_280
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 142
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d05f7b96a0c9c74cb54be927b3e9357
+      internalID: 2105899181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_281
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d23116dd64a6c1549a1f3eab8292436a
+      internalID: -1923330230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_282
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bce65dad7e1523544916a23f8dcdaeb2
+      internalID: -1230188748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_283
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a1a10b83f40a344ea5958a7d9ba3b1d
+      internalID: -218563518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_284
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7729426c07bbeb34494240bf038abd11
+      internalID: 443987743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_285
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1428a64888f311438a179821fc68d5e
+      internalID: -777243817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_286
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db2af5999a6acd0468321ad1140906fc
+      internalID: 1369523391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_287
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f3bf75aae1bfc14fa03d010d3e458d3
+      internalID: -73965183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_288
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cda8dd565f7c3004e9f1b82724235613
+      internalID: -1263440227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_289
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f57df70cc263982499af4da2169c0c38
+      internalID: 739576579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_290
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2587e83b939ff488ba4328cb326d2b
+      internalID: -789561010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_291
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ccc683660043064aaf5cda7e0b68a06
+      internalID: 1850284089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_292
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bea04675bdf1d24c8b608309766b65a
+      internalID: -943399891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_293
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c37cf25921b7a204bb8896d63c07c5f3
+      internalID: -203659430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_294
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97279aebd4d5f7244a1a4fd6d5e0087d
+      internalID: -1671986399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_295
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4da93bbcaf7746f4d8aa8e01f326b2cf
+      internalID: -1886645744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_296
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 72
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95d508b25fd44dc4da2bd556aa63728a
+      internalID: 1550130643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_297
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0812c6b91be8de6469181365c90dc71d
+      internalID: -759867789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_298
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08eb8fa7892dd4a49b9e0317bc98997e
+      internalID: -1192490042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_299
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff3f44dcaa584a047abac5c9cf9e87c3
+      internalID: 2094677318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_300
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c914f7e9b8882de498b9e2d79a20ac90
+      internalID: 344021283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_301
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b24c74e4d4d0664c8dfdf5384ed5bd6
+      internalID: -1232971254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_302
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d342d76cc446c45a485a8f3d4c3a0d
+      internalID: -2027009502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_303
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 065610ca5236ea04ebced39318f989b0
+      internalID: 116160306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_304
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c98736b38f4bf684ca32115de369e368
+      internalID: -811371082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_305
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2627de2b38e2d3458dfb4531830f140
+      internalID: 1582735884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_306
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e3322d478dc1de49b8686d04e89c7ee
+      internalID: 1101608338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_307
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3c1d7bb919705e49ab51277b18e92d3
+      internalID: 1377505813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_308
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b03a8e6fa5dfe07439efc11cd36a35e2
+      internalID: 883957351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_309
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f10e7dbf88d2de4e967fc0926c636a2
+      internalID: -389808786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_310
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d1f8466b789c874eb39445224c3cde7
+      internalID: 1276960184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_311
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0b3551091c885344a88f164db2b7864
+      internalID: -1931662471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desert-ground-path-v1_312
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 2
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95b5266228288514abe6da9fce2a10ce
+      internalID: 1399902209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b22f2c0cf22e80f41a61480aac19eb3f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":32.0,"y":32.0},"gridSpriteSize":{"x":70.0,"y":70.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      desert-ground-path-v1_0: -9070413391712894985
+      desert-ground-path-v1_1: -1935476417
+      desert-ground-path-v1_10: -1539871738
+      desert-ground-path-v1_100: -1884812708
+      desert-ground-path-v1_101: 901604591
+      desert-ground-path-v1_102: -197999643
+      desert-ground-path-v1_103: -683261715
+      desert-ground-path-v1_104: -1458292474
+      desert-ground-path-v1_105: 797640151
+      desert-ground-path-v1_106: 1116353208
+      desert-ground-path-v1_107: -877052316
+      desert-ground-path-v1_108: -628315548
+      desert-ground-path-v1_109: -259551014
+      desert-ground-path-v1_11: 1379572475
+      desert-ground-path-v1_110: -1790735903
+      desert-ground-path-v1_111: -381119735
+      desert-ground-path-v1_112: 723913811
+      desert-ground-path-v1_113: 612503157
+      desert-ground-path-v1_114: 776438556
+      desert-ground-path-v1_115: 80435153
+      desert-ground-path-v1_116: -1074076125
+      desert-ground-path-v1_117: 1296910559
+      desert-ground-path-v1_118: -963134215
+      desert-ground-path-v1_119: 357437195
+      desert-ground-path-v1_12: 1336313568
+      desert-ground-path-v1_120: -1853366569
+      desert-ground-path-v1_121: -527524329
+      desert-ground-path-v1_122: 1400456484
+      desert-ground-path-v1_123: 635568497
+      desert-ground-path-v1_124: -1254594602
+      desert-ground-path-v1_125: 484278821
+      desert-ground-path-v1_126: -1077202183
+      desert-ground-path-v1_127: -1638343855
+      desert-ground-path-v1_128: -430361490
+      desert-ground-path-v1_129: -66132468
+      desert-ground-path-v1_13: 671023394
+      desert-ground-path-v1_130: -981248004
+      desert-ground-path-v1_131: 44050641
+      desert-ground-path-v1_132: 1228904558
+      desert-ground-path-v1_133: 1516792848
+      desert-ground-path-v1_134: 102916546
+      desert-ground-path-v1_135: 2023405688
+      desert-ground-path-v1_136: 190360575
+      desert-ground-path-v1_137: 1894451237
+      desert-ground-path-v1_138: -2086846690
+      desert-ground-path-v1_139: -17515008
+      desert-ground-path-v1_14: -1238783734
+      desert-ground-path-v1_140: -1965588002
+      desert-ground-path-v1_141: -2031660666
+      desert-ground-path-v1_142: 1986210970
+      desert-ground-path-v1_143: 602703091
+      desert-ground-path-v1_144: 116527969
+      desert-ground-path-v1_145: 1192381652
+      desert-ground-path-v1_146: -968865983
+      desert-ground-path-v1_147: -282563522
+      desert-ground-path-v1_148: -159433752
+      desert-ground-path-v1_149: 1199320678
+      desert-ground-path-v1_15: 450470337
+      desert-ground-path-v1_150: 45849087
+      desert-ground-path-v1_151: 908458490
+      desert-ground-path-v1_152: -165495252
+      desert-ground-path-v1_153: -1073370105
+      desert-ground-path-v1_154: -1068394997
+      desert-ground-path-v1_155: 806534312
+      desert-ground-path-v1_156: -708678355
+      desert-ground-path-v1_157: -115210760
+      desert-ground-path-v1_158: 743953622
+      desert-ground-path-v1_159: -1327590122
+      desert-ground-path-v1_16: 1574197405
+      desert-ground-path-v1_160: -1636895309
+      desert-ground-path-v1_161: 1069023910
+      desert-ground-path-v1_162: 748950293
+      desert-ground-path-v1_163: -2145289058
+      desert-ground-path-v1_164: -356524356
+      desert-ground-path-v1_165: 1371145126
+      desert-ground-path-v1_166: 1901626533
+      desert-ground-path-v1_167: -121147489
+      desert-ground-path-v1_168: -1558986450
+      desert-ground-path-v1_169: 1438924864
+      desert-ground-path-v1_17: -44655461
+      desert-ground-path-v1_170: -2094707712
+      desert-ground-path-v1_171: -1965700003
+      desert-ground-path-v1_172: 1639735831
+      desert-ground-path-v1_173: 2111027650
+      desert-ground-path-v1_174: -415452937
+      desert-ground-path-v1_175: 1775814322
+      desert-ground-path-v1_176: 1079159899
+      desert-ground-path-v1_177: 1649799119
+      desert-ground-path-v1_178: 1575806238
+      desert-ground-path-v1_179: -662966622
+      desert-ground-path-v1_18: 1150392109
+      desert-ground-path-v1_180: -1298520845
+      desert-ground-path-v1_181: 754887871
+      desert-ground-path-v1_182: 199011470
+      desert-ground-path-v1_183: -1920758269
+      desert-ground-path-v1_184: -1061647228
+      desert-ground-path-v1_185: 1925073175
+      desert-ground-path-v1_186: 1996168104
+      desert-ground-path-v1_187: -314234401
+      desert-ground-path-v1_188: -781877726
+      desert-ground-path-v1_189: -518068739
+      desert-ground-path-v1_19: 2094080547
+      desert-ground-path-v1_190: 25479545
+      desert-ground-path-v1_191: -1698827175
+      desert-ground-path-v1_192: 1318183861
+      desert-ground-path-v1_193: 1878247940
+      desert-ground-path-v1_194: 429165131
+      desert-ground-path-v1_195: 1656565176
+      desert-ground-path-v1_196: -3108710
+      desert-ground-path-v1_197: 1280065537
+      desert-ground-path-v1_198: 704655863
+      desert-ground-path-v1_199: -647146958
+      desert-ground-path-v1_2: -133797840
+      desert-ground-path-v1_20: 1589297400
+      desert-ground-path-v1_200: -1851285006
+      desert-ground-path-v1_201: 2124822010
+      desert-ground-path-v1_202: -263856910
+      desert-ground-path-v1_203: 2101189121
+      desert-ground-path-v1_204: -730394960
+      desert-ground-path-v1_205: 14450843
+      desert-ground-path-v1_206: -160881369
+      desert-ground-path-v1_207: 843398967
+      desert-ground-path-v1_208: 1137238965
+      desert-ground-path-v1_209: -353282621
+      desert-ground-path-v1_21: 1394011450
+      desert-ground-path-v1_210: -680393470
+      desert-ground-path-v1_211: -242008112
+      desert-ground-path-v1_212: -1784395842
+      desert-ground-path-v1_213: -1794980152
+      desert-ground-path-v1_214: -1279642967
+      desert-ground-path-v1_215: 1622358753
+      desert-ground-path-v1_216: 1508759937
+      desert-ground-path-v1_217: -205944606
+      desert-ground-path-v1_218: 1330416536
+      desert-ground-path-v1_219: -1217680132
+      desert-ground-path-v1_22: -1139659877
+      desert-ground-path-v1_220: -1730522093
+      desert-ground-path-v1_221: -1300958292
+      desert-ground-path-v1_222: -2123773285
+      desert-ground-path-v1_223: -594207476
+      desert-ground-path-v1_224: -812948496
+      desert-ground-path-v1_225: -1464218174
+      desert-ground-path-v1_226: 1840505024
+      desert-ground-path-v1_227: 447845937
+      desert-ground-path-v1_228: 852168404
+      desert-ground-path-v1_229: 481403632
+      desert-ground-path-v1_23: 1220223149
+      desert-ground-path-v1_230: 1265001168
+      desert-ground-path-v1_231: 640815821
+      desert-ground-path-v1_232: 81904049
+      desert-ground-path-v1_233: 1155325845
+      desert-ground-path-v1_234: 43683430
+      desert-ground-path-v1_235: 157083700
+      desert-ground-path-v1_236: 600746267
+      desert-ground-path-v1_237: 574628764
+      desert-ground-path-v1_238: -1692835926
+      desert-ground-path-v1_239: 2105395856
+      desert-ground-path-v1_24: 1580355462
+      desert-ground-path-v1_240: -2106140161
+      desert-ground-path-v1_241: 202849694
+      desert-ground-path-v1_242: 2097123972
+      desert-ground-path-v1_243: 273757591
+      desert-ground-path-v1_244: -759578474
+      desert-ground-path-v1_245: -903972603
+      desert-ground-path-v1_246: 192137795
+      desert-ground-path-v1_247: -521259691
+      desert-ground-path-v1_248: -185882304
+      desert-ground-path-v1_249: -1766180156
+      desert-ground-path-v1_25: 132800622
+      desert-ground-path-v1_250: -1477676766
+      desert-ground-path-v1_251: 817845516
+      desert-ground-path-v1_252: 32037152
+      desert-ground-path-v1_253: -771639024
+      desert-ground-path-v1_254: -50465284
+      desert-ground-path-v1_255: 113981623
+      desert-ground-path-v1_256: -1509400521
+      desert-ground-path-v1_257: 1131408116
+      desert-ground-path-v1_258: 83810123
+      desert-ground-path-v1_259: 2135992935
+      desert-ground-path-v1_26: -1809844068
+      desert-ground-path-v1_260: 1658721785
+      desert-ground-path-v1_261: 108971365
+      desert-ground-path-v1_262: 1055322273
+      desert-ground-path-v1_263: 1840272159
+      desert-ground-path-v1_264: -1454690497
+      desert-ground-path-v1_265: 1474513093
+      desert-ground-path-v1_266: -2053665188
+      desert-ground-path-v1_267: -322824778
+      desert-ground-path-v1_268: 917039307
+      desert-ground-path-v1_269: -327589676
+      desert-ground-path-v1_27: -1029985021
+      desert-ground-path-v1_270: -1448398825
+      desert-ground-path-v1_271: -1518429112
+      desert-ground-path-v1_272: 1552088555
+      desert-ground-path-v1_273: -1297092126
+      desert-ground-path-v1_274: 178440689
+      desert-ground-path-v1_275: 1228851022
+      desert-ground-path-v1_276: 342347591
+      desert-ground-path-v1_277: 416235561
+      desert-ground-path-v1_278: -730904507
+      desert-ground-path-v1_279: -1267532702
+      desert-ground-path-v1_28: -753292191
+      desert-ground-path-v1_280: 2105899181
+      desert-ground-path-v1_281: -1923330230
+      desert-ground-path-v1_282: -1230188748
+      desert-ground-path-v1_283: -218563518
+      desert-ground-path-v1_284: 443987743
+      desert-ground-path-v1_285: -777243817
+      desert-ground-path-v1_286: 1369523391
+      desert-ground-path-v1_287: -73965183
+      desert-ground-path-v1_288: -1263440227
+      desert-ground-path-v1_289: 739576579
+      desert-ground-path-v1_29: 1663958878
+      desert-ground-path-v1_290: -789561010
+      desert-ground-path-v1_291: 1850284089
+      desert-ground-path-v1_292: -943399891
+      desert-ground-path-v1_293: -203659430
+      desert-ground-path-v1_294: -1671986399
+      desert-ground-path-v1_295: -1886645744
+      desert-ground-path-v1_296: 1550130643
+      desert-ground-path-v1_297: -759867789
+      desert-ground-path-v1_298: -1192490042
+      desert-ground-path-v1_299: 2094677318
+      desert-ground-path-v1_3: -2077144015
+      desert-ground-path-v1_30: -638209073
+      desert-ground-path-v1_300: 344021283
+      desert-ground-path-v1_301: -1232971254
+      desert-ground-path-v1_302: -2027009502
+      desert-ground-path-v1_303: 116160306
+      desert-ground-path-v1_304: -811371082
+      desert-ground-path-v1_305: 1582735884
+      desert-ground-path-v1_306: 1101608338
+      desert-ground-path-v1_307: 1377505813
+      desert-ground-path-v1_308: 883957351
+      desert-ground-path-v1_309: -389808786
+      desert-ground-path-v1_31: 1230749840
+      desert-ground-path-v1_310: 1276960184
+      desert-ground-path-v1_311: -1931662471
+      desert-ground-path-v1_312: 1399902209
+      desert-ground-path-v1_32: 1922860470
+      desert-ground-path-v1_33: 1282686368
+      desert-ground-path-v1_34: 1321754678
+      desert-ground-path-v1_35: 403163342
+      desert-ground-path-v1_36: 221371676
+      desert-ground-path-v1_37: -1844865948
+      desert-ground-path-v1_38: -493114508
+      desert-ground-path-v1_39: 453670308
+      desert-ground-path-v1_4: 1704638265
+      desert-ground-path-v1_40: 913209040
+      desert-ground-path-v1_41: -2051694338
+      desert-ground-path-v1_42: 1300763533
+      desert-ground-path-v1_43: -1856604960
+      desert-ground-path-v1_44: -1349031488
+      desert-ground-path-v1_45: 147514711
+      desert-ground-path-v1_46: 675245110
+      desert-ground-path-v1_47: -903788324
+      desert-ground-path-v1_48: 1111491790
+      desert-ground-path-v1_49: -1526224404
+      desert-ground-path-v1_5: -352344956
+      desert-ground-path-v1_50: -1915256084
+      desert-ground-path-v1_51: 554748160
+      desert-ground-path-v1_52: 1264451495
+      desert-ground-path-v1_53: -491824350
+      desert-ground-path-v1_54: 1127804487
+      desert-ground-path-v1_55: 217495699
+      desert-ground-path-v1_56: -1555555514
+      desert-ground-path-v1_57: 1396195386
+      desert-ground-path-v1_58: -11783975
+      desert-ground-path-v1_59: 28268764
+      desert-ground-path-v1_6: 1176221151
+      desert-ground-path-v1_60: -1041157995
+      desert-ground-path-v1_61: -734487733
+      desert-ground-path-v1_62: 1629331051
+      desert-ground-path-v1_63: -605338726
+      desert-ground-path-v1_64: -1492586361
+      desert-ground-path-v1_65: -1099975580
+      desert-ground-path-v1_66: 1910755527
+      desert-ground-path-v1_67: -901709803
+      desert-ground-path-v1_68: 1450301874
+      desert-ground-path-v1_69: 1305065722
+      desert-ground-path-v1_7: 738522143
+      desert-ground-path-v1_70: -2026624781
+      desert-ground-path-v1_71: -1796822969
+      desert-ground-path-v1_72: -1500169793
+      desert-ground-path-v1_73: -484971882
+      desert-ground-path-v1_74: 482616975
+      desert-ground-path-v1_75: -1354468591
+      desert-ground-path-v1_76: 982134734
+      desert-ground-path-v1_77: 1266514906
+      desert-ground-path-v1_78: 1910497710
+      desert-ground-path-v1_79: -1117612390
+      desert-ground-path-v1_8: -89302408
+      desert-ground-path-v1_80: -1295041594
+      desert-ground-path-v1_81: -92106003
+      desert-ground-path-v1_82: 1532385471
+      desert-ground-path-v1_83: 881065709
+      desert-ground-path-v1_84: 1305384817
+      desert-ground-path-v1_85: -1485354460
+      desert-ground-path-v1_86: -753266700
+      desert-ground-path-v1_87: 920139548
+      desert-ground-path-v1_88: 586625946
+      desert-ground-path-v1_89: -1239156073
+      desert-ground-path-v1_9: -1699534328
+      desert-ground-path-v1_90: 1017233283
+      desert-ground-path-v1_91: -1160252766
+      desert-ground-path-v1_92: -1988833853
+      desert-ground-path-v1_93: 1437552824
+      desert-ground-path-v1_94: -1189610701
+      desert-ground-path-v1_95: -1098858437
+      desert-ground-path-v1_96: 40258773
+      desert-ground-path-v1_97: -374242075
+      desert-ground-path-v1_98: 750104328
+      desert-ground-path-v1_99: 2060189780
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

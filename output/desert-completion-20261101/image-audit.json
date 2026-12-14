@@ -1,0 +1,72 @@
+[
+  {
+    "File": "desert-cliff-access-v1.png",
+    "Width": 1983,
+    "Height": 793,
+    "Samples": 4096,
+    "TransparentSamples": 269,
+    "PartialAlphaSamples": 3827,
+    "SampledOpaqueColors": 0,
+    "Native32pxCertified": false
+  },
+  {
+    "File": "desert-cliff-fronts-v1.png",
+    "Width": 1983,
+    "Height": 793,
+    "Samples": 4096,
+    "TransparentSamples": 1034,
+    "PartialAlphaSamples": 3062,
+    "SampledOpaqueColors": 0,
+    "Native32pxCertified": false
+  },
+  {
+    "File": "desert-ground-path-v1.png",
+    "Width": 1122,
+    "Height": 1402,
+    "Samples": 4096,
+    "TransparentSamples": 590,
+    "PartialAlphaSamples": 3506,
+    "SampledOpaqueColors": 0,
+    "Native32pxCertified": false
+  },
+  {
+    "File": "desert-plateau-top-v1.png",
+    "Width": 1254,
+    "Height": 1254,
+    "Samples": 4096,
+    "TransparentSamples": 1813,
+    "PartialAlphaSamples": 2283,
+    "SampledOpaqueColors": 0,
+    "Native32pxCertified": false
+  },
+  {
+    "File": "desert-small-nature-v1.png",
+    "Width": 2172,
+    "Height": 724,
+    "Samples": 4096,
+    "TransparentSamples": 3066,
+    "PartialAlphaSamples": 1027,
+    "SampledOpaqueColors": 3,
+    "Native32pxCertified": false
+  },
+  {
+    "File": "desert-tech-complements-v1.png",
+    "Width": 2172,
+    "Height": 724,
+    "Samples": 4096,
+    "TransparentSamples": 2589,
+    "PartialAlphaSamples": 1506,
+    "SampledOpaqueColors": 1,
+    "Native32pxCertified": false
+  },
+  {
+    "File": "desert-water-v1.png",
+    "Width": 1774,
+    "Height": 887,
+    "Samples": 4096,
+    "TransparentSamples": 718,
+    "PartialAlphaSamples": 3378,
+    "SampledOpaqueColors": 0,
+    "Native32pxCertified": false
+  }
+]

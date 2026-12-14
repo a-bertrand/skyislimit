@@ -21,7 +21,7 @@ public sealed class SandboxPatrol : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (SceneTransition.IsBusy || GameSession.HasPendingEncounter || radius <= 0 || speed <= 0) return;
+        if (radius <= 0 || speed <= 0) return;
         if (pause > 0) { pause -= Time.fixedDeltaTime; return; }
         Vector2 delta = Vector2.right * direction;
         float step = speed * Time.fixedDeltaTime;

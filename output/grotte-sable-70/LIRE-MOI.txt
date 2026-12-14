@@ -1,0 +1,121 @@
+INTÉRIEUR DE GROTTE DE SABLE — 70 × 70
+
+Utiliser grotte-sable-70.png, une planche de 1680 × 1960 pixels.
+Elle contient 24 colonnes et 28 lignes de 70 × 70 pixels.
+Cette planche représente l'intérieur souterrain une fois entré dans la grotte.
+Le sol est en sable beige. Les parois brunes creusées en niches remontent
+vers une voûte en surplomb avec des pointes suspendues. Le toit est sombre,
+les reliefs reçoivent une lumière chaude indirecte et les pieds de paroi
+présentent des accumulations de sable.
+
+UNITY
+
+La copie importée est dans Assets/_Game/Art/DesertModular/Grotte70.
+Sprite Multiple, 70 Pixels Per Unit, Point, aucune compression, aucun mipmap,
+Max Size 2048. Découpage Grid By Cell Size 70 × 70, Offset 0, Padding 0.
+La Grid utilise Cell Size 1 × 1 et les Transform un Scale de 1.
+L'importeur prépare les 672 rectangles et conserve leurs identifiants.
+Les huit prefabs Grotte70 utilisent Sprite-Lit-Default pour recevoir les lumières 2D.
+Le menu Tools/RPG/Grotte sable 70 permet de corriger leurs matériaux et de tester
+leur réaction à une lumière d'intensité zéro puis un.
+
+REPÉRAGE DE LA PLANCHE
+
+Compter depuis 1, à partir du coin supérieur gauche.
+
+Ligne 1
+  Colonnes 1–8      huit variantes de sol sableux.
+  Colonnes 9–16     huit variantes de roche brune pour les replats intérieurs.
+  Colonnes 17–24    huit variantes de roche sombre pour remplir le massif.
+Ligne 2, colonnes 1–8
+  Huit variantes de sable clair pour les chemins et les dépôts de sable.
+
+Lignes 3–8
+  Colonnes 1–8      47 configurations de salle creusée dans le massif.
+  Colonnes 9–16     47 configurations de plateforme sur le sable.
+  Colonnes 17–24    47 configurations de sable clair sur fond transparent.
+
+Les trois familles utilisent le même ordre.
+Première ligne du bloc
+  Centre, bord N, bord E, bord S, bord O, coin extérieur NO, NE, SE.
+Deuxième ligne du bloc
+  Coin extérieur SO, coin intérieur NO, NE, SE, SO, passage vertical,
+  passage horizontal, cellule isolée.
+Les lignes suivantes couvrent les extrémités, T, croisements et autres
+combinaisons de coins. La dernière case de chaque bloc est vide.
+Le détail de chaque masque est dans _work/inventaire.csv.
+
+Lignes 9–12
+  Six grands murs intérieurs voûtés de 4 × 4 cases, avec toit sombre au-dessus.
+  Utiliser les modules entiers pour prolonger une paroi nord de la salle.
+Lignes 13–15
+  Six façades de plateforme basse de 4 × 3 cases, sommet compris.
+Lignes 20–23
+  Six façades de plateforme haute de 4 × 4 cases, sommet compris.
+Pour les façades de plateforme, le premier module finit à gauche, le dernier
+finit à droite. Les quatre modules centraux sont répétables.
+Les parois continues se raccordent sur les bords des modules de 70 pixels.
+
+Lignes 16–19
+  Huit décors, chacun dans un rectangle de 3 × 4 cases, de gauche à droite.
+  Flèches de grès, pilier stratifié, rochers groupés, dalle inclinée,
+  éboulis, colonne brisée, dune basse et arche rocheuse.
+
+Lignes 24–27
+  Colonnes 1–2      arrondi gauche haut de 2 × 4 cases.
+  Colonnes 3–4      arrondi droit haut de 2 × 4 cases.
+  Colonnes 9–10     escalier haut étroit de 2 × 4 cases.
+  Colonnes 11–13    escalier haut large de 3 × 4 cases.
+Lignes 24–26
+  Colonnes 5–6      arrondi gauche bas de 2 × 3 cases.
+  Colonnes 7–8      arrondi droit bas de 2 × 3 cases.
+  Colonnes 14–15    escalier bas étroit de 2 × 3 cases.
+  Colonnes 16–18    escalier bas large de 3 × 3 cases.
+
+Lignes 24–27, pièces d'enveloppe intérieure
+  Colonnes 19–20    angle intérieur nord-ouest de 2 × 4 cases.
+  Colonnes 21–22    angle intérieur nord-est de 2 × 4 cases.
+  Colonne 23       paroi latérale ouest de 1 × 4 cases.
+  Colonne 24       paroi latérale est de 1 × 4 cases.
+Les angles intérieurs raccordent la voûte de fond à une paroi latérale.
+Les parois latérales se prolongent verticalement et bordent le sable.
+
+CONSTRUIRE UNE SALLE
+
+Remplir le massif avec la roche sombre, puis placer la famille salle pour
+dessiner le sol et son contour. N désigne le bord nord du sol, au contact
+du mur de fond. E et O montrent les parois latérales. S ferme la salle avec
+une lèvre rocheuse basse. Les angles rentrants permettent les renfoncements,
+les masses centrales et les passages entre salles. Garder la caméra fixe.
+
+Utiliser les centres et leurs huit variantes pour agrandir les surfaces.
+Le sable clair se peint sur une Tilemap au-dessus du sol grâce à son alpha.
+Encadrer les grands murs de fond avec les angles intérieurs, puis prolonger
+les côtés avec les parois latérales. Placer ces modules entiers sur une
+couche de décor distincte. Les escaliers
+montent vers le nord et doivent correspondre à une ouverture des collisions.
+
+PREFABS
+
+Les huit prefabs se trouvent dans Assets/_Game/Prefabs/DesertModular/Grotte70.
+Ils utilisent des sprites entiers, un pivot au pied, 70 PPU et le tri par
+pivot sur Default, Order in Layer 0.
+Les flèches de grès, le pilier, les rochers, la dalle et la colonne ont une
+collision basse. Les éboulis, la dune et l'arche sont traversables.
+Les collisions du terrain et des accès se configurent dans le niveau.
+
+Menu Tools > RPG > Grotte sable 70 > Creer les prefabs.
+Une relance conserve les prefabs existants et leurs réglages personnalisés.
+
+SOURCES ET CONTRÔLES
+
+Les illustrations ont été créées avec ImageGen intégré.
+Les prompts de cette correction intérieure sont dans _work/interieur/prompts.txt,
+_work/interieur/prompts-decors.txt et _work/interieur/prompt-sable.txt.
+Les sources utilisées sont dans _work/interieur.
+Tools/BuildCaveSand.ps1 assemble la grille, les raccords et les variantes.
+_work/assemblage.png montre une salle voûtée et ses passages construits avec
+les tuiles exportées.
+Les rapports validation.txt, unity-validation.txt et prefabs-validation.txt
+se trouvent dans _work. Les répétitions de motifs restent perceptibles
+sur les grandes étendues, particulièrement sur les longues parois.

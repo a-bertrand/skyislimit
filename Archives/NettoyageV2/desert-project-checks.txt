@@ -1,0 +1,6 @@
+PASS Désert autonome au démarrage ; démonstration des arbres séparée du build.
+PASS Tous les prefabs : composants et références sérialisées valides.
+PASS DesertModulaire.unity : aucun script ni lien manquant.
+PASS ArbresVent.unity : aucun script ni lien manquant.
+PASS Shaders du vent, du sable et des empreintes compilés.
+SUCCESS

@@ -1,0 +1,22 @@
+PASS Départ dans l'Arche
+PASS Nouveau décor raccordé
+PASS Explorateur remplacé par le sprite détaillé
+PASS Atlas des personnages découpé
+PASS Point de départ libre de toute collision
+PASS Chemin parcouru par le joueur jusqu'à Navette
+PASS Embarquement verrouillé avant le briefing
+PASS Chemin parcouru par le joueur jusqu'à Archiviste
+PASS Dialogue de l'archiviste accessible
+PASS Quête acceptée sans déplacement forcé
+PASS Chemin parcouru par le joueur jusqu'à Medecin
+PASS Infirmerie accessible et soin fonctionnel
+PASS Chemin parcouru par le joueur jusqu'à Mecanicien
+PASS Atelier accessible et mécanicien présent
+PASS Chemin parcouru par le joueur jusqu'à Navette
+PASS Départ au vaisseau vers la planète
+PASS Chemin parcouru par le joueur jusqu'à Navette
+PASS Retour proposé par le vaisseau posé
+PASS Retour de planète vers la station améliorée
+PASS Arrivée au quai sans collision avec la coque
+PASS Quête conservée à l'aller-retour
+PASS Parcours physique terminé sans erreur Unity

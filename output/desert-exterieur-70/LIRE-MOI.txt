@@ -1,0 +1,98 @@
+DÉSERT EXTÉRIEUR — 10 VARIATIONS — CASES DE 70 PIXELS
+
+La planche principale est desert-exterieur-70.png.
+3500 × 3080 pixels, 50 colonnes et 44 lignes, découpage exact de 70 × 70.
+
+DANS UNITY
+
+Sélectionner Desert-Exterieur-70 dans Window → 2D → Tile Palette.
+Les 748 tuiles de terrain sont déjà préparées et nommées par famille et rôle.
+La palette conserve le rangement du PNG. Les décors s'utilisent en prefabs.
+
+Art dans Assets/_Game/Art/DesertModular/Exterieur70.
+Palette dans Assets/_Game/Art/Palettes/Desert-Exterieur-70.prefab.
+40 prefabs dans Assets/_Game/Prefabs/DesertModular/Exterieur70.
+
+Les réglages d'import sont Sprite Multiple, 70 PPU, Point, aucune compression,
+aucun mipmap, Max Size 4096 et NPOT None. La Grid utilise Cell Size 1 × 1.
+Pour un découpage manuel, Grid By Cell Size 70 × 70, Offset 0, Padding 0.
+
+REPÉRAGE DU PNG
+
+Compter les lignes et colonnes depuis 1, au coin supérieur gauche.
+
+Ligne 1, cinq groupes de 10 variantes de matière
+  Colonnes 1–10       sable orange.
+  Colonnes 11–20      chemin sable clair.
+  Colonnes 21–30      sommet commun aux plateformes et montagnes.
+  Colonnes 31–40      eau peu profonde.
+  Colonnes 41–50      eau profonde.
+
+Lignes 3–11, cinq familles de contours
+  Colonnes 1–10       chemin transparent.
+  Colonnes 11–20      plateforme.
+  Colonnes 21–30      montagne.
+  Colonnes 31–40      eau peu profonde.
+  Colonnes 41–50      eau profonde.
+
+Dans chaque famille, les rangées ont le même rôle.
+  Ligne 3            centre.
+  Ligne 4            bords N, E, S, O.
+  Ligne 5            angles sortants NO, NE, SE, SO.
+  Ligne 6            angles rentrants NO, NE, SE, SO.
+  Ligne 7            passages NS et EO, bouts reliés à N/E/S/O, pièce isolée.
+  Ligne 8            jonctions en T, côté fermé N, E, S, O.
+  Lignes 9–11        combinaisons complexes et croisements.
+
+Les 47 configurations sont toutes présentes. Les cases vides séparent les
+catégories. Les noms des Tile assets précisent la famille et le rôle.
+
+Lignes 13–16
+  Colonnes 1–40       dix parois hautes de 4 × 4 cases.
+  Colonnes 41–42      terminaison arrondie gauche.
+  Colonnes 43–44      terminaison arrondie droite.
+  Colonnes 45–46      escalier étroit.
+  Colonnes 47–49      escalier large.
+
+Lignes 17–19
+  Même rangement pour les parois basses et les accès, hauts de trois cases.
+
+Lignes 20–22, colonnes 1–40
+  Dix variantes de face rocheuse seule, de 4 × 3 cases.
+
+Lignes 24–28
+  Dix arbres, chacun dans un rectangle de 5 × 5 cases.
+
+Lignes 29–31
+  Colonnes 1–30       dix rochers de 3 × 3 cases.
+  Colonnes 31–50      dix plantes de 2 × 2 cases, sur les lignes 29–30.
+
+Lignes 33–38 puis 39–44
+  Dix grandes falaises, chacune dans un rectangle de 10 × 6 cases.
+  Première rangée    Front-A, Front-B, Angle-NO, Angle-NE, Retour-O.
+  Seconde rangée     Retour-E, Angle-SO, Angle-SE, Renfoncement, Terminaison.
+
+UTILISATION
+
+Peindre le chemin sur une Tilemap au-dessus du sol pour utiliser son alpha.
+Entourer l'eau profonde d'au moins une case d'eau peu profonde.
+Sélectionner les parois hautes ou basses par module complet dans la palette.
+Les dix milieux se répètent horizontalement avec leurs arrondis et escaliers.
+
+Placer les grandes falaises en prefabs. Leur recouvrement compose les masses
+rocheuses qui ferment le décor et créent de la profondeur. Les façades de
+terrain constituent la série à raccord exact sur la grille. Un assemblage
+de contrôle se trouve dans _work/assemblage.png.
+
+Les 10 arbres et 10 rochers ont des collisions basses. Les 10 grandes falaises
+ont un PolygonCollider2D suivant le pied du relief et un point de tri dédié.
+Les 10 plantes sont traversables. Les 40 prefabs utilisent Sprite-Lit-Default
+et réagissent aux lumières 2D. Leurs sprites entiers partagent la planche PNG.
+
+Les règles réutilisables sont dans Contexts/GenerationRules.md.
+Les sources artistiques, prompts, inventaire et validations sont dans _work.
+Les matières et contours approuvés proviennent du kit desert-complet-70.
+Les 40 décors ont été générés pour cette version avec l'outil ImageGen intégré.
+
+Tools → RPG → Desert exterieur 70 fournit la préparation et les vérifications.
+Une relance conserve les identifiants et les collisions personnalisées des prefabs.

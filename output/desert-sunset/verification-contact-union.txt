@@ -1,0 +1,8 @@
+PASS Ombre de reference visible
+PASS Deux ombres superposees ne sont pas plus sombres qu'une seule
+PASS Ombre du personnage arretee a l'obstacle: 1581/7202 pixels
+PASS Ombre restauree lorsque l'obstacle est retire
+PASS Profil de contact de la falaise present
+PASS Contact falaise flip=False colonnes=524 ecartMax=0
+PASS Contact falaise flip=True colonnes=524 ecartMax=0
+PASS Scene de travail conservee

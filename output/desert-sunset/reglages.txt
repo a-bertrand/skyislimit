@@ -1,0 +1,7 @@
+Scene=Assets/_Game/Scenes/Desert.unity
+Global Light 2D
+Color=#FFD0A6
+Intensity=0.68
+Ombres solaires paralleles au sol. Direction=(1,-0.65), longueur=1.35, opacite=0.32
+Ombres=127
+Sauvegarde=output/desert-sunset/Desert-avant-coucher-20261104-181632.unity

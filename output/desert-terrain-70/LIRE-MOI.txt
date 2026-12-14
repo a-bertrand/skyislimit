@@ -1,0 +1,45 @@
+FICHIER À IMPORTER : desert-sol-plateformes-montagnes-70.png
+
+1120 × 700 pixels = 16 colonnes × 10 lignes.
+Unity : Sprite Mode Multiple ; Grid By Cell Size 70 × 70.
+Offset 0, Padding 0, Pixels Per Unit 70, Grid 1 × 1.
+Point, sans compression ni mipmaps.
+
+Dans ce projet, le menu Tools > RPG > Terrain desert > Decouper en 70 x 70
+applique le découpage et vérifie les 160 rectangles dans Unity.
+Pour un découpage manuel : Type = Grid By Cell Size, Pixel Size = 70 x 70,
+puis Slice et Apply. Le découpage Automatic peut garder toute la planche
+en un seul sprite car les cases opaques se touchent.
+
+CONTENU (lignes et colonnes comptées à partir de 1)
+Ligne 1 : 8 sols, 4 intérieurs de plateforme, 4 intérieurs de montagne.
+Lignes 2 à 4 : 47 configurations de plateforme.
+Lignes 5 à 7 : 47 configurations de montagne.
+Dans la première ligne de chacune des deux familles :
+1 centre ; 2 bord N ; 3 bord E ; 4 bord S ; 5 bord O ;
+6 coin extérieur NO ; 7 NE ; 8 SE ; 9 SO ;
+10 coin intérieur NO ; 11 NE ; 12 SE ; 13 SO ;
+14 passage N-S ; 15 passage E-O ; 16 îlot.
+Les deux lignes suivantes ajoutent terminaisons, T et combinaisons d'angles rentrants.
+La dernière case de chaque famille est vide.
+
+Lignes 8 à 10, colonnes 1 à 8 : façades complètes.
+Sélectionner un rectangle de 1 × 3 cases : raccord du dessus + paroi.
+Colonne 1 = extrémité gauche ; 2 à 7 = milieux répétables ; 8 = extrémité droite.
+La face rocheuse elle-même fait 140 pixels de haut.
+Lignes 8 à 9, colonnes 9 à 16 : parois seules, 1 × 2 cases.
+
+Le nord, le sud, l'est et l'ouest désignent les contours du dessus.
+La vue reste celle de la référence : les grandes faces verticales visibles regardent le sud.
+
+Les PNG dans _work sont des sources et des contrôles, pas des palettes à importer.
+_work/assemblage-verifie.png assemble les véritables cellules exportées :
+contour fermé, angle rentrant, passages, jonctions et montagne en L.
+Les vérifications contrôlent les pixels des bords compatibles et les raccords des façades.
+La géométrie est raccordée ; le motif naturel de la texture reste répétable et peut être visible.
+
+Illustrations : outil intégré ImageGen, référence fournie par l'utilisateur.
+Préparation : recadrage, assemblage de quartiers et harmonisation des bandes de raccord.
+Couleurs détaillées conservées, sans réduction à 16 couleurs.
+Prompts et table des cases dans _work.
+

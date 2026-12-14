@@ -1,0 +1,5 @@
+PASS Désert jouable chargé sans erreur
+PASS Trois variantes visibles sur les cinq arbres du désert en Play
+PASS Vent actif sur tous les arbres du niveau
+PASS Arrivée du joueur hors collision
+PASS Intégration dans le désert terminée sans erreur Unity

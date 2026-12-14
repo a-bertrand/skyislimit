@@ -116,5 +116,5 @@ InitTestScene*.unity*
 # macOS
 .DS_Store
 
-# Local LDtk automatic backups (the maps themselves are versioned)
-/ldtk-maps/backups/
+# Archives locales de migration, hors des ressources du jeu
+/Archives/*.zip

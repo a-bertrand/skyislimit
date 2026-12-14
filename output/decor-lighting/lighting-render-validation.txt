@@ -1,0 +1,4 @@
+PASS
+Prefabs=81
+VisiblePixels=62152
+DarkToLitRatio=0

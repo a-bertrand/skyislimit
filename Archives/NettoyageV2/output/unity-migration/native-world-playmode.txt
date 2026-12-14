@@ -1,0 +1,9 @@
+PASS Sandbox/Nacre_Outpost : caméra unique, héros animé, départ libre et objets valides.
+PASS Atelier/Nacre_Outpost : caméra unique, héros animé, départ libre et objets valides.
+PASS Atelier/Laboratoire : caméra unique, héros animé, départ libre et objets valides.
+PASS Atelier/NouvelleCarte : caméra unique, héros animé, départ libre et objets valides.
+PASS Atelier/Dessert : caméra unique, héros animé, départ libre et objets valides.
+PASS Expedition/Arche : caméra unique, héros animé, départ libre et objets valides.
+PASS Expedition/Asterion : caméra unique, héros animé, départ libre et objets valides.
+PASS Expedition/Grotte : caméra unique, héros animé, départ libre et objets valides.
+SUCCESS

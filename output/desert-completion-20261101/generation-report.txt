@@ -1,0 +1,60 @@
+COMPLEMENTS GRAPHIQUES DU DESERT — 1 novembre 2026
+
+Generation realisee avec l'outil integre image_gen, a partir de
+Contexts/GenerationRules.md et des assets du desert examines dans le projet.
+
+Destination des sept PNG :
+Assets/_Game/Art/DesertModular/Complements/
+
+Fichier                              Resolution source   Cible logique
+desert-ground-path-v1.png             1122 x 1402         128 x 160
+desert-plateau-top-v1.png              1254 x 1254         128 x 128
+desert-cliff-fronts-v1.png             1983 x 793          160 x 64
+desert-cliff-access-v1.png             1983 x 793          160 x 64
+desert-water-v1.png                   1774 x 887          256 x 128
+desert-small-nature-v1.png             2172 x 724           96 x 32
+desert-tech-complements-v1.png         2172 x 724          192 x 64
+
+Contenu :
+- Sable et transitions du chemin, y compris les coins internes demandes.
+- Dessus de plateau et contours, separes des faces verticales.
+- Bande de falaise frontale, avec terminaisons et sections centrales.
+- Rampe, escalier et entree de grotte dans le meme materiau.
+- Eau peu profonde sur sable et eau profonde sur eau peu profonde.
+- Buisson sec, plante en rosette et petite pierre.
+- Troncon de conduite, panneau detache et reservoir industriel.
+
+Les arbres, les gros rochers, la caisse et la balise existaient deja.
+Les nouveaux fichiers sont des ajouts ; les images existantes et la scene
+n'ont pas ete remplacees.
+
+CONTROLES ET LIMITES
+
+Les sept PNG sont lisibles et possedent un canal alpha. Les rendus ont ete
+inspectes visuellement. Plusieurs iterations ont corrige les lignes de
+quadrillage, le relief du dessus de plateau et la structure de l'eau.
+
+Ce sont des SOURCES GRAPHIQUES GENEREES, pas des atlas certifies prets pour
+l'autotiling. Le generateur n'a pas respecte les resolutions exactes et
+l'echelle entiere demandees. Certains contours et raccords restent a
+ajuster. La limitation a 16 couleurs n'est pas certifiee.
+
+L'audit par echantillonnage detecte aussi de l'alpha intermediaire dans
+les parties dessinees : leur opacite doit etre normalisee avant livraison
+de tuiles de terrain opaques. Les masques de transparence restent a revoir.
+
+Avant utilisation comme tuiles dans Unity : preparation en 32 x 32,
+correction des raccords, controle de palette et d'alpha, decoupage des
+sprites, puis validation sur une carte de test. Aucune compatibilite
+automatique avec DesertTrailTile ni integration a la scene n'est revendiquee.
+
+TRACABILITE
+
+prompts.json : ensemble initial des prompts.
+generation-manifest.json : prompts soumis, corrections et fichiers retenus.
+image-audit.json : dimensions et echantillonnage de transparence.
+layouts/ : gabarits geometriques de placement, sans textures artistiques.
+make-layouts.ps1 : production de ces gabarits uniquement.
+
+Les illustrations ont ete produites et corrigees avec image_gen.
+Le script de gabarits ne fabrique ni ne retouche leurs textures.

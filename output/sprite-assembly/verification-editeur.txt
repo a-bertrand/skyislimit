@@ -1,0 +1,9 @@
+PASS Trois morceaux créés ; image complète conservée mais masquée
+PASS Une seule échelle commune, sans compensation sur les morceaux
+PASS Origine commune : tous les morceaux restent à zéro pour le rendu pixel art
+PASS Les coordonnées restent exactes après rotation et changement de taille du parent
+PASS Mise à jour sans doublon et sans écraser le tri personnalisé
+PASS Annuler restitue le placement manuel avant recalage
+PASS Rétablir restaure le recalage exact
+PASS Retournement horizontal conservé pour l'ensemble
+PASS Découpes, pivots et image source non modifiés

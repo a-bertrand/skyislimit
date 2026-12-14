@@ -1,0 +1,9 @@
+PASS
+Dimensions=1120x700
+Cell=70x70
+ConfigurationsParFamille=47
+AdjacentEdgesChecked=38339
+EdgePixelMismatches=0
+WallPixelMismatches=0
+CompleteFrontMismatches=0
+OpaqueTerrain=True

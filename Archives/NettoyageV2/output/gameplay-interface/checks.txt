@@ -1,0 +1,23 @@
+PASS Scène courante et menu disponibles
+PASS Menu ouvre et suspend la partie
+PASS Exploration et batterie figées dans tous les onglets
+PASS Carte alimentée par le niveau réellement visité
+PASS Bouton Utiliser soigne et consomme exactement un objet
+PASS Bouton Soigner utilise le module et son coût réel
+PASS Bouton Équiper modifie les caractéristiques
+PASS Changer de combinaison ne recharge pas gratuitement
+PASS Fermer restaure le temps de jeu
+PASS Lancement du combat via le flux de rencontre
+PASS Présentation ATB initialisée
+PASS Pause combat fige la jauge ATB
+PASS Missile équipé consomme sa batterie
+PASS Victoire avec les statistiques de départ et les commandes réelles
+PASS PV et batterie de combat conservés au retour
+PASS Rencontre vaincue mémorisée et bon niveau restauré
+PASS Deux pierres associées débloquent Résonance en jeu
+PASS Combat Magie en atmosphère hostile
+PASS Profil et atmosphère transmis au combat
+PASS Impulsion paie la magie et survie consomme la batterie
+PASS Victoire Magie en milieu hostile
+PASS Magie et batterie conservées entre les scènes
+PASS Interface et retour de combat vérifiés.

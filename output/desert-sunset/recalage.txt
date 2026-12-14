@@ -1,0 +1,4 @@
+Profiles=15
+Shadows=127
+Union=Max
+Sampling=1 column per sprite pixel

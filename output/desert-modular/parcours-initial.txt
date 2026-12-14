@@ -1,0 +1,78 @@
+PASS Début de la quête dans la station
+PASS Chemin maintenu dans Arche
+PASS Arche : accès physique à Archiviste
+PASS Mission acceptée auprès d'Ilyne
+PASS Chemin maintenu dans Arche
+PASS Arche : accès physique à Navette
+PASS Arrivée sur le désert
+PASS Désert : sol et chemin en Tilemaps natives
+PASS Désert : ancienne image de fond absente
+PASS Désert : falaises, arbres et rochers indépendants
+PASS desert : explorateur détaillé conservé
+PASS desert : arrivée hors collision
+PASS Chemin maintenu dans Asterion
+PASS Asterion : contact et transition en combat
+PASS Asterion : décor de combat adapté
+PASS Asterion : victoire par attaques normales
+PASS Asterion : retour et ennemi vaincu mémorisé
+PASS PV de combat conservés
+PASS Chemin maintenu dans Asterion
+PASS Asterion : contact et transition en combat
+PASS Asterion : décor de combat adapté
+PASS Asterion : victoire par attaques normales
+PASS Asterion : retour et ennemi vaincu mémorisé
+PASS PV de combat conservés
+PASS Chemin maintenu dans Asterion
+PASS Asterion : contact et transition en combat
+PASS Asterion : décor de combat adapté
+PASS Asterion : victoire par attaques normales
+PASS Asterion : retour et ennemi vaincu mémorisé
+PASS PV de combat conservés
+PASS Chemin maintenu dans Asterion
+PASS Asterion : accès physique à Navette
+PASS Vaisseau du désert : soin disponible
+PASS Chemin maintenu dans Asterion
+PASS Asterion : accès physique à EntreeGrotte
+PASS Passage physique jusqu'à l'entrée de grotte
+PASS cave : décor visible chargé
+PASS cave : explorateur détaillé conservé
+PASS cave : arrivée hors collision
+PASS Fragment encore protégé par les créatures de la grotte
+PASS Chemin maintenu dans Grotte
+PASS Grotte : accès physique à Medbay
+PASS Borne médicale de la grotte accessible
+PASS Chemin maintenu dans Grotte
+PASS Grotte : contact et transition en combat
+PASS Grotte : décor de combat adapté
+PASS Grotte : victoire par attaques normales
+PASS Grotte : retour et ennemi vaincu mémorisé
+PASS PV de combat conservés
+PASS Chemin maintenu dans Grotte
+PASS Grotte : contact et transition en combat
+PASS Grotte : décor de combat adapté
+PASS Grotte : victoire par attaques normales
+PASS Grotte : retour et ennemi vaincu mémorisé
+PASS PV de combat conservés
+PASS Chemin maintenu dans Grotte
+PASS Grotte : contact et transition en combat
+PASS Grotte : décor de combat adapté
+PASS Grotte : victoire par attaques normales
+PASS Grotte : retour et ennemi vaincu mémorisé
+PASS PV de combat conservés
+PASS Chemin maintenu dans Grotte
+PASS Grotte : accès physique à Relique
+PASS Fragment récupéré après les trois victoires
+PASS Chemin maintenu dans Grotte
+PASS Grotte : accès physique à SortieGrotte
+PASS Sortie de la grotte vers le désert
+PASS Monstres du désert toujours absents au retour
+PASS Chemin maintenu dans Asterion
+PASS Asterion : accès physique à Navette
+PASS Retour au quai de l'Arche
+PASS Chemin maintenu dans Arche
+PASS Arche : accès physique à Archiviste
+PASS Fragment remis et récompense unique versée
+PASS Chemin maintenu dans Arche
+PASS Arche : accès physique à Archiviste
+PASS Dialogue répété sans doubler la récompense
+PASS Parcours physique désert/grotte/remise terminé sans erreur Unity

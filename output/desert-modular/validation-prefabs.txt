@@ -1,0 +1,13 @@
+PASS Atelier/Nacre_Outpost : objets, sprites, tuiles, caméra et identités persistants.
+PASS Atelier/Laboratoire : objets, sprites, tuiles, caméra et identités persistants.
+PASS Atelier/NouvelleCarte : objets, sprites, tuiles, caméra et identités persistants.
+PASS Atelier/Dessert : objets, sprites, tuiles, caméra et identités persistants.
+PASS Expedition/Arche : objets, sprites, tuiles, caméra et identités persistants.
+PASS Expedition/Asterion : objets, sprites, tuiles, caméra et identités persistants.
+PASS Expedition/Grotte : objets, sprites, tuiles, caméra et identités persistants.
+PASS Nacre/Nacre_Outpost : objets, sprites, tuiles, caméra et identités persistants.
+PASS Déplacement d'objet et polygone de collision précis conservés après sauvegarde/rechargement d'un prefab temporaire.
+PASS Sandbox : aucune dépendance de carte externe.
+PASS Atelier : aucune dépendance de carte externe.
+PASS Expedition : aucune dépendance de carte externe.
+SUCCESS

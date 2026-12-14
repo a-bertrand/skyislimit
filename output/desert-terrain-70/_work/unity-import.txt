@@ -1,0 +1,12 @@
+PASS
+Asset=Assets/_Game/Art/DesertModular/Atlas70/desert-sol-plateformes-montagnes-70.png
+Source=1120x700
+Imported=1120x700
+Sprites=160
+Rect=70x70
+Offset=0
+Padding=0
+PPU=70
+WorldSize=1x1
+Scene=Desert
+SceneDirtyPreserved=True

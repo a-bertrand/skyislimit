@@ -1,0 +1,6 @@
+PASS
+ShadowCount=127
+VisibleAtStartup=True
+ShadowPixels=95845
+UnexpectedBrightening=0
+SunDirection=(1.00, -0.65)

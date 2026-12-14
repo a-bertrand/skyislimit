@@ -35,6 +35,7 @@ public class DayNightCycle : MonoBehaviour
 
     public void Setup(float startTime, bool hint)
     {
+        globalLight = GetComponent<Light2D>();
         timeOfDay = startTime;
         showHint = hint;
         Apply();
@@ -50,7 +51,7 @@ public class DayNightCycle : MonoBehaviour
     private void Awake()
     {
         globalLight = GetComponent<Light2D>();
-        Apply();
+        if (enabled) Apply();
     }
 
     private void Update()
@@ -82,7 +83,7 @@ public class DayNightCycle : MonoBehaviour
 
     private void OnGUI()
     {
-        if (!showHint || GameMenu.IsOpen) return;
+        if (!showHint || Time.timeScale <= 0) return;
         var hours = Mathf.FloorToInt(timeOfDay * 24f);
         var minutes = Mathf.FloorToInt((timeOfDay * 24f - hours) * 60f);
         GUI.Label(new Rect(10, Screen.height - 28, 400, 24), $"{hours:00}:{minutes:00}  —  maintenir T : faire avancer le temps");

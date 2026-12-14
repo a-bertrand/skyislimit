@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: e4ebdbc59710a8a43b0541b238031fc6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4155922255157286583
+    second: prop-atlas_0
+  - first:
+      213: 8487106272114464987
+    second: prop-atlas_1
+  - first:
+      213: -8969439413172879951
+    second: prop-atlas_2
+  - first:
+      213: 4763659136185128988
+    second: prop-atlas_3
+  - first:
+      213: 6183853321945541300
+    second: prop-atlas_4
+  - first:
+      213: 1113205744509947497
+    second: prop-atlas_5
+  - first:
+      213: -1923191240686591472
+    second: prop-atlas_6
+  - first:
+      213: -4519284505593482414
+    second: prop-atlas_7
+  - first:
+      213: -5383785941732048999
+    second: prop-atlas_8
+  - first:
+      213: 2141212160756475943
+    second: prop-atlas_9
+  - first:
+      213: 2529660716501037611
+    second: prop-atlas_10
+  - first:
+      213: -7781022579535476555
+    second: prop-atlas_11
+  - first:
+      213: 1955135806593544771
+    second: prop-atlas_12
+  - first:
+      213: 6837310690470420858
+    second: prop-atlas_13
+  - first:
+      213: 2625033695774863441
+    second: prop-atlas_14
+  - first:
+      213: -58235471856649969
+    second: prop-atlas_15
+  - first:
+      213: 4719352216749578685
+    second: prop-atlas_16
+  - first:
+      213: 5417634893031198372
+    second: prop-atlas_17
+  - first:
+      213: 1993838212753800550
+    second: prop-atlas_18
+  - first:
+      213: 6241633809490316047
+    second: prop-atlas_19
+  - first:
+      213: 2352694013482624537
+    second: prop-atlas_20
+  - first:
+      213: 6310901059155575354
+    second: prop-atlas_21
+  - first:
+      213: -3536987083343163778
+    second: prop-atlas_22
+  - first:
+      213: -8628304890694839237
+    second: prop-atlas_23
+  - first:
+      213: 3936169119229681788
+    second: prop-atlas_24
+  - first:
+      213: 4400167783459576977
+    second: prop-atlas_25
+  - first:
+      213: 9168341747789962690
+    second: prop-atlas_26
+  - first:
+      213: 2890089188169495215
+    second: prop-atlas_27
+  - first:
+      213: 6123652274392071135
+    second: prop-atlas_28
+  - first:
+      213: 6063703146441806522
+    second: prop-atlas_29
+  - first:
+      213: -1982045146853618434
+    second: prop-atlas_30
+  - first:
+      213: 1245988360669895668
+    second: prop-atlas_31
+  - first:
+      213: 8783438292570915309
+    second: prop-atlas_32
+  - first:
+      213: 35541767770428837
+    second: prop-atlas_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: prop-atlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1054
+        width: 246
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b65ac4a54dcca930800000000000000
+      internalID: 4155922255157286583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_1
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1144
+        width: 138
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd85f58103248c570800000000000000
+      internalID: 8487106272114464987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_2
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 1087
+        width: 123
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd31773066268380800000000000000
+      internalID: -8969439413172879951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_3
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1142
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18db53debaeb1240800000000000000
+      internalID: 4763659136185128988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_4
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1169
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4baeea535d571d550800000000000000
+      internalID: 6183853321945541300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_5
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1211
+        width: 42
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e80730ab6e27f00800000000000000
+      internalID: 1113205744509947497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_6
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1092
+        width: 78
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012abbf81c37f45e0800000000000000
+      internalID: -1923191240686591472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_7
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1173
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2537c25bfa64841c0800000000000000
+      internalID: -4519284505593482414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_8
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 1084
+        width: 53
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99fb154e533f845b0800000000000000
+      internalID: -5383785941732048999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_9
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 487
+        width: 592
+        height: 747
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728e2a69d1d17bd10800000000000000
+      internalID: 2141212160756475943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_10
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1156
+        width: 78
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22fd49d4092b1320800000000000000
+      internalID: 2529660716501037611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_11
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1217
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b88e758031440490800000000000000
+      internalID: -7781022579535476555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_12
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1199
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342b7a748a9022b10800000000000000
+      internalID: 1955135806593544771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_13
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 1171
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71687ce8d103ee50800000000000000
+      internalID: 6837310690470420858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_14
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1112
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15077100d3efd6420800000000000000
+      internalID: 2625033695774863441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_15
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1108
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0938aa952b113ff0800000000000000
+      internalID: -58235471856649969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_16
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 634
+        width: 562
+        height: 459
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db99f4146d18e7140800000000000000
+      internalID: 4719352216749578685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_17
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1082
+        width: 24
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aec2e93b3e4f2b40800000000000000
+      internalID: 5417634893031198372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_18
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 1064
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d3aca6a498bab10800000000000000
+      internalID: 1993838212753800550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_19
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 1082
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b0db051ecbe9650800000000000000
+      internalID: 6241633809490316047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_20
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1058
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916e1da7db276a020800000000000000
+      internalID: 2352694013482624537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_21
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1076
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32ca93a313d49750800000000000000
+      internalID: 6310901059155575354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_22
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1042
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e8f2accf81aeec0800000000000000
+      internalID: -3536987083343163778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_23
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 921
+        width: 66
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b345e58aa6a124880800000000000000
+      internalID: -8628304890694839237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 686
+        height: 621
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c702c8f85f410a630800000000000000
+      internalID: 3936169119229681788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_25
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 505
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cd9353949801d30800000000000000
+      internalID: 4400167783459576977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_26
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 513
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd97606e3e7c3f70800000000000000
+      internalID: 9168341747789962690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 6
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa23a06edc8ab1820800000000000000
+      internalID: 2890089188169495215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_28
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 515
+        height: 478
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbf62f8c459bf450800000000000000
+      internalID: 6123652274392071135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_29
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 35
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2151382e9962450800000000000000
+      internalID: 6063703146441806522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_30
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 37
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcc005b07c5e74e0800000000000000
+      internalID: -1982045146853618434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_31
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb100000d3aa4110800000000000000
+      internalID: 1245988360669895668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_32
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 35
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1c047279a05e970800000000000000
+      internalID: 8783438292570915309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prop-atlas_33
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 23
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a555aaac054e7000800000000000000
+      internalID: 35541767770428837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      prop-atlas_0: 4155922255157286583
+      prop-atlas_1: 8487106272114464987
+      prop-atlas_10: 2529660716501037611
+      prop-atlas_11: -7781022579535476555
+      prop-atlas_12: 1955135806593544771
+      prop-atlas_13: 6837310690470420858
+      prop-atlas_14: 2625033695774863441
+      prop-atlas_15: -58235471856649969
+      prop-atlas_16: 4719352216749578685
+      prop-atlas_17: 5417634893031198372
+      prop-atlas_18: 1993838212753800550
+      prop-atlas_19: 6241633809490316047
+      prop-atlas_2: -8969439413172879951
+      prop-atlas_20: 2352694013482624537
+      prop-atlas_21: 6310901059155575354
+      prop-atlas_22: -3536987083343163778
+      prop-atlas_23: -8628304890694839237
+      prop-atlas_24: 3936169119229681788
+      prop-atlas_25: 4400167783459576977
+      prop-atlas_26: 9168341747789962690
+      prop-atlas_27: 2890089188169495215
+      prop-atlas_28: 6123652274392071135
+      prop-atlas_29: 6063703146441806522
+      prop-atlas_3: 4763659136185128988
+      prop-atlas_30: -1982045146853618434
+      prop-atlas_31: 1245988360669895668
+      prop-atlas_32: 8783438292570915309
+      prop-atlas_33: 35541767770428837
+      prop-atlas_4: 6183853321945541300
+      prop-atlas_5: 1113205744509947497
+      prop-atlas_6: -1923191240686591472
+      prop-atlas_7: -4519284505593482414
+      prop-atlas_8: -5383785941732048999
+      prop-atlas_9: 2141212160756475943
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

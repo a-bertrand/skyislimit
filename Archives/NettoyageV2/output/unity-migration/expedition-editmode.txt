@@ -1,0 +1,25 @@
+PASS Carte Expedition importée
+PASS Catalogue de mission embarqué
+PASS Trois lieux : Arche, Asterion et Grotte
+PASS Arche : prefab, joueur, caméra et identifiants valides
+PASS Station sans rencontres hostiles
+PASS Asterion : prefab, joueur, caméra et identifiants valides
+PASS Asterion : plusieurs monstres visibles
+PASS Scarabée des dunes : fiche et sprite de combat disponibles
+PASS Scarabée des dunes : vaincu par le héros de départ sans bonus de test
+PASS Scarabée des dunes : fiche et sprite de combat disponibles
+PASS Scarabée des dunes : vaincu par le héros de départ sans bonus de test
+PASS Scarabée des dunes : fiche et sprite de combat disponibles
+PASS Scarabée des dunes : vaincu par le héros de départ sans bonus de test
+PASS Grotte : prefab, joueur, caméra et identifiants valides
+PASS Grotte : plusieurs monstres visibles
+PASS Scarabée des dunes : fiche et sprite de combat disponibles
+PASS Scarabée des dunes : vaincu par le héros de départ sans bonus de test
+PASS Scarabée des dunes : fiche et sprite de combat disponibles
+PASS Scarabée des dunes : vaincu par le héros de départ sans bonus de test
+PASS Gardien de la stèle : fiche et sprite de combat disponibles
+PASS Gardien de la stèle : vaincu par le héros de départ sans bonus de test
+PASS Trois PNJ et embarquement présents dans la station
+PASS Une seule relique à récupérer
+PASS Exploration enregistrée dans le build
+PASS Scène de combat enregistrée dans le build

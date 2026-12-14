@@ -1,0 +1,13 @@
+Dimensions=2240x1960
+Cell=70x70
+Families=5x47
+Trees=5
+Props=12
+TransparentPath=True
+RoundedEnds=4
+Stairs=4
+CheckedEdges=202436
+EdgeMismatches=0
+MaterialMismatches=0
+WallMismatches=0
+SameSummitMaterial=True

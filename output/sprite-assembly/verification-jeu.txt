@@ -1,0 +1,7 @@
+PASS Assemblage chargé dans le désert en Play
+PASS Sprites persistants et matériau commun conservés
+PASS Aucun essai manuel ou visuel complet affiché en double
+PASS Chaque morceau peut être trié indépendamment du groupe de la navette
+PASS Agrandir la racine garde les trois parties assemblées
+PASS Colliders conservés après le test d'échelle
+PASS Rendu du vaisseau terminé sans erreur Unity

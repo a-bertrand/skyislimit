@@ -1,0 +1,55 @@
+MATERIALS
+
+Use the attached image as the exact art direction reference. Generate a desert game texture source sheet, SIX seamless material swatches in a precise 3-column by 2-row grid, each swatch square, full bleed, no margins, no spacing, no text or labels. Entire canvas 3:2. Every square is filled by only its material, seen directly from above.
+Top left: calm muted rust-orange fine desert sand, same hue as reference base ground, sparse tiny grains.
+Top middle: warm pale golden compacted sandy path, same hue as reference path, subtle speckles.
+Top right: plateau and mountain summit surface, muted terracotta ochre sandstone dust with small subtle cracks, clearly distinguishable from ground but NOT darker chocolate brown. This EXACT material will be used for ALL plateau and mountain tops.
+Bottom left: shallow muted turquoise water with sandy floor visible, restrained ripples, absolutely no shoreline or framing.
+Bottom middle: deep opaque dark blue-green water, calm fine horizontal ripples, absolutely no shoreline or framing.
+Bottom right: another quiet patch of the SAME plateau summit terracotta sandstone material as top right, with small cracks varied.
+Preserve reference's rich detailed pixel-art textures and nuanced colors. Consistent pixel density, upper-left illumination but spatially uniform brightness across each square. Materials repeat without directional gradients, vignette, center hotspots or dark borders. No rock border, pedestal, waves, foam, objects, plants, sky or 3D perspective. High-detail source sheet, not enlarged blocky pixels.
+
+---
+
+TREES
+
+Using the attached image as art reference, generate FIVE separate full-body alien desert tree sprites on genuine transparent background. One evenly spaced horizontal row of exactly five trees, five equal-width slots, canvas ratio about 5:2. Every trunk, canopy, roots and contact shadow fully inside its own slot with clean transparent separation. Same camera as reference JRPG 3/4, same pale twisted trunks, muted blue-green leafy canopies, fine detailed pixel art and upper-left lighting. Same physical scale and texture density.
+Tree 1 broad umbrella canopy, stout branching trunk.
+Tree 2 clearly forked double canopy, thinner twisted trunk.
+Tree 3 wind-bent tree leaning gently right, compact elongated canopy.
+Tree 4 younger upright slender tree with small tiered foliage, visibly smaller but same texture scale.
+Tree 5 ancient knotted trunk with asymmetrical broad canopy, exposed roots.
+Keep silhouettes distinct. Base of every tree aligned to one shared baseline. Roots remain small, no huge rock pedestal or terrain patch. Retain subtle rust-orange dust near roots. No grass, shrubs, labels, grid, extra props, white outline or background. Rich nuanced source colors, no posterization, no large pixel blocks.
+
+---
+
+CLIFF
+
+Use image 1 for the detailed red sandstone game-art style, image 2 for shared material colors. Generate ONE continuous broad sandstone CLIFF FRONT texture strip. Wide canvas ratio 3:1. Fill the entire canvas with the vertical rock face, edge to edge. No top floor, no side faces, no separate objects, no margin, no transparency gaps, no frame. This strip will be cut into repeatable 4-cell-wide modules. Flat south-facing front in the reference JRPG view.
+Very important: three/four continuous horizontal sediment layers run straight across the ENTIRE width, at identical vertical heights, and arrive at both image edges at those same heights. Large broad natural sedimentary slabs, varied fine erosion, cracks and chips inside. Keep the left/right ends compatible, no end cap. Avoid rounded columns, stacked cylindrical pillars, curved arch-like sagging horizontal layers or vertical bands of different brightness. The lower edge is the base of the wall with a restrained darker contact line; no foreground ground material. Upper edge is a narrow continuous pale rock lip. The overall rust-orange tone matches reference. Detailed nuanced pixel-art textures without posterization. Identical top-left illumination everywhere, no side-to-side gradient, no vignette. Interior cracks create variation without changing the layer heights at module boundaries.
+
+---
+
+SHORES
+
+Use attached image as material reference. Output a precise horizontal strip of THREE equally sized square seamless terrain transition source blocks, canvas ratio 3:1, no padding or margin. No text, grid or frames. Each square represents a 3x3 tiles block. Each has a large solid rounded square of inner material inset exactly 1/15 of the square width from all four edges. Smooth straight boundary segments and small rounded corners. Keep the shape almost rectangular, not a cross, X, meandering path, lake illustration or separate tile swatches.
+First square: pale golden compacted sand filling rounded rectangle, muted rust-orange ground outside.
+Second square: shallow muted turquoise water with sandy floor visible inside rounded rectangle, SAME rust-orange ground outside.
+Third square: opaque dark teal deep water inside rounded rectangle, SAME shallow turquoise water outside.
+Boundary locations identical in all three blocks. Preserve the supplied materials' detailed pixel-art shading, quiet grain and restrained ripples. Natural finely irregular boundary only within a very narrow band. Keep 85 percent of each block uninterrupted inner material. No rock border, raised edge, foam ribbon, extra objects, vegetation or color gradient across the whole image. Every pixel opaque.
+
+---
+
+PROPS
+
+Use attached atlas for the exact art style. Generate a transparent source sheet of TWELVE separate natural desert props in a strict four-column by three-row layout, with each sprite completely inside its equal rectangular cell, generous transparent separation. No text, grid, labels or background.
+Row 1: broad layered red sandstone boulder; tall weathered sandstone boulder; low split boulder; two stacked angular slabs.
+Row 2: small round red rock; small flat red rock; cluster of three pebbles; elongated broken sandstone slab.
+Row 3: dry golden grass tuft; small muted blue-green grass tuft; dry twiggy desert shrub; small blue-green rosette plant.
+Same red sandstone materials, detailed JRPG pixel art, upper-left light and top-down 3/4 view as attached reference. Full nuanced colors, readable silhouettes, small base shadows only. Consistent scale and grain, larger objects occupy more space inside their cells. No pedestals, no scenery, no sci-fi props.
+
+---
+
+CLIFF REVISION
+
+Generate a broad repeatable red desert CLIFF FRONT for a detailed pixel-art JRPG, using image 1 as the art style and material reference and image 2 as the continuous horizontal layer layout reference. One continuous opaque vertical cliff wall filling the entire wide 3:1 canvas, no top floor or landscape. Three thick courses of chunky sandstone slabs, major horizontal dark joints at precisely 1/3 and 2/3 height across the entire strip. Make the stone relief, thick ledges, dark purple-brown recesses and red-orange faces as clearly dimensional and chunky as the cliff in image 1. Very large irregular natural stone blocks, occasional vertical cracks, broad flat front planes with bevelled corners, no cylinders or pillars. A narrow warm highlighted lip at the very top, stronger dark shading under each ledge, darkest at the foot, small attached rubble only along the very bottom. Continuous sediment beds must reach the left and right image edges at identical heights, with consistent lighting and color there. Keep the major joints straight and level, interior cracking can vary. Fixed upper-left light, south-facing front elevation only, rich nuanced crisp pixel texture matching image 1. No thin plywood grain, no flat overhead ground texture, no lateral perspective, no side faces, no text, no grid, no border, no isolated boulders or trees. Output an art material strip suitable for technical cropping into several adjoining wall modules.

@@ -1,0 +1,12 @@
+Dimensions=1680x1960
+Cell=70x70
+Families=3x47
+MaterialVariants=32
+Props=8
+RoundedEnds=4
+Stairs=4
+InteriorCorners=2
+SideWalls=2
+CheckedEdges=121230
+Mismatches=0
+TransparentOverlay=True

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbdf73d0a71aa5c4bb1d63546935924a, type: 3}
+  m_Name: Vent-Desert
+  m_EditorClassIdentifier: Assembly-CSharp::TreeWindProfile
+  direction: {x: 1, y: 0.18}
+  strength: 1
+  sandSpeed: 2.2
+  sandDensity: 1
+  footprintErosion: 0.035
+  swayPixels: 2.5
+  speed: 0.9
+  gust: 0.45
+  flutter: 0.22
+  pixelsPerUnit: 32
+  framesPerSecond: 12

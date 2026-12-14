@@ -1,0 +1,2 @@
+PASS Transform et Collider2D du prefab et de la scène conservés exactement.
+PASS Un seul niveau autonome, sans quête ni rencontres de combat.

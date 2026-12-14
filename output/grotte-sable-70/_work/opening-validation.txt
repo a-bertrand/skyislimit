@@ -1,0 +1,2 @@
+ChangedPixels=114676
+OutsideOpening=0

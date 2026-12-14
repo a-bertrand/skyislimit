@@ -1,0 +1,9 @@
+ChangedRenderers=0
+Arche-Rocheuse/Arche-Rocheuse=Universal Render Pipeline/2D/Sprite-Lit-Default
+Colonne-Brisee/Colonne-Brisee=Universal Render Pipeline/2D/Sprite-Lit-Default
+Dalle-Inclinee/Dalle-Inclinee=Universal Render Pipeline/2D/Sprite-Lit-Default
+Dune-Basse/Dune-Basse=Universal Render Pipeline/2D/Sprite-Lit-Default
+Eboulis/Eboulis=Universal Render Pipeline/2D/Sprite-Lit-Default
+Fleches-de-Gres/Fleches-de-Gres=Universal Render Pipeline/2D/Sprite-Lit-Default
+Pilier-Stratifie/Pilier-Stratifie=Universal Render Pipeline/2D/Sprite-Lit-Default
+Rochers-Groupes/Rochers-Groupes=Universal Render Pipeline/2D/Sprite-Lit-Default
